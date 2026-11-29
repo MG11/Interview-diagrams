@@ -22,3 +22,4 @@ dot -Tpng -Gdpi=120 file.dot -o file.png
 - [Request funnel](flash-sale/request-funnel.png)
 - [Buy flow](flash-sale/buy-flow.png)
 - [Reservation lifecycle](flash-sale/reservation-lifecycle.png)
+- [Text diagrams (terminal-friendly)](flash-sale/text-diagrams.md)
