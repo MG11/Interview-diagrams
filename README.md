@@ -1,0 +1,18 @@
+# Interview Diagrams
+
+Left-to-right diagrams for system design (HLD) interview prep. Each `.png` is rendered from the `.dot` file next to it with Graphviz:
+
+```bash
+dot -Tpng -Gdpi=120 file.dot -o file.png
+```
+
+## Ticketmaster
+- [Architecture](ticketmaster/architecture.png)
+- [Waiting room](ticketmaster/waiting-room.png)
+- [Booking flow](ticketmaster/booking-flow.png)
+- [Seat lifecycle](ticketmaster/seat-lifecycle.png)
+
+## Notification System
+- [Architecture](notification-system/architecture.png)
+- [Happy path](notification-system/happy-path.png)
+- [Failure handling](notification-system/failure-handling.png)

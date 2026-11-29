@@ -1,0 +1,16 @@
+digraph G {
+  rankdir=LR; nodesep=0.4; ranksep=0.3; pad=0.4;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=14 width=2.1 height=1.4 penwidth=1.5 fillcolor="#E8F5E9"];
+  edge [penwidth=1.8 color="#555555"];
+  label="Happy Path — \"Order Shipped\" by Email + Push"; labelloc=t; fontsize=22; fontname="Helvetica-Bold";
+  s1 [label="1. Order Service\nPOST /notifications\nIdempotency-Key" fillcolor="#E3F2FD"];
+  s2 [label="2. Save request\n+ outbox in\nONE DB txn"];
+  s3 [label="3. Return\n202 Accepted\n(saved, not sent)" fillcolor="#E3F2FD"];
+  s4 [label="4. Outbox relay\npublishes to\nKafka"];
+  s5 [label="5. Planner:\nprefs · template\n2 deliveries\nEMAIL + PUSH"];
+  s6 [label="6. Each delivery\nto its own\nchannel queue"];
+  s7 [label="7. Worker claims\n(lock + lease)\ncalls provider"];
+  s8 [label="8. Provider\naccepts →\nPROVIDER_\nACCEPTED"];
+  s9 [label="9. Webhook\nlater →\nDELIVERED" fillcolor="#C8E6C9"];
+  s1->s2->s3->s4->s5->s6->s7->s8->s9;
+}

@@ -1,0 +1,19 @@
+digraph G {
+  rankdir=LR; pad=0.4; nodesep=0.5;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=13 penwidth=1.5];
+  edge [penwidth=1.6 fontname="Helvetica" fontsize=11 color="#555555"];
+  label="What Happens When a Provider Call Fails"; labelloc=t; fontsize=18; fontname="Helvetica-Bold";
+  call [label="Worker calls\nprovider" fillcolor="#E3F2FD"];
+  ok [label="Success\n→ PROVIDER_ACCEPTED" fillcolor="#C8E6C9"];
+  tr [label="Temporary error\n(429, 5xx)" fillcolor="#FFF9C4"];
+  pm [label="Permanent error\n(bad email, invalid token)" fillcolor="#FFCDD2"];
+  to [label="Timeout\n(did it send?)" fillcolor="#FFE0B2"];
+  wait [label="RETRY_WAIT\nbackoff: 5s → 30s → 2m → 10m" fillcolor="#FFF9C4"];
+  dlq [label="Retries exhausted\n→ FAILED + DLQ" fillcolor="#FFCDD2"];
+  fail [label="FAILED\n(no retry)" fillcolor="#FFCDD2"];
+  unk [label="UNKNOWN\n→ reconcile with provider\nbefore retrying" fillcolor="#FFE0B2"];
+  call->ok; call->tr; call->pm; call->to;
+  tr->wait; wait->call [label="Scheduler re-queues" style=dashed];
+  wait->dlq [label="max attempts"];
+  pm->fail; to->unk;
+}

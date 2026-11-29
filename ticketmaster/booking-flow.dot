@@ -1,0 +1,20 @@
+digraph G {
+  rankdir=LR; nodesep=0.45; ranksep=0.35; pad=0.4;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=14 width=2.3 height=1.3 fixedsize=false penwidth=1.5 fillcolor="#E8F5E9"];
+  edge [penwidth=1.8 color="#555555"];
+  label="Booking Flow — Hold → Pay → Confirm"; labelloc=t; fontsize=22; fontname="Helvetica-Bold";
+  s1 [label="1. User picks\nseats A1, A2" fillcolor="#E3F2FD"];
+  s2 [label="2. ONE DB txn\nseats → HELD\nonly if AVAILABLE\n(all-or-nothing)"];
+  s3 [label="3. Return\nhold_id · price\nexpires in 10 min" fillcolor="#E3F2FD"];
+  s4 [label="4. User clicks Pay\norder =\nPAYMENT_PENDING\n+ grace period"];
+  s5 [label="5. AUTHORIZE card\nidempotency key\n= order_id"];
+  s6 [label="6. ONE DB txn\nseats → BOOKED\norder → CONFIRMED\ntickets + outbox"];
+  s7 [label="7. CAPTURE\npayment\n→ 201 Confirmed" fillcolor="#C8E6C9"];
+  s8 [label="8. Kafka →\nQR ticket email\nseat map · analytics" fillcolor="#FFE0B2"];
+  f2 [label="Seat taken\n→ 409\nsuggest others" fillcolor="#FFCDD2"];
+  f3 [label="No payment\nin 10 min\n→ seats freed" fillcolor="#FFF9C4"];
+  f5 [label="Card declined\n→ retry until\nhold expires" fillcolor="#FFCDD2"];
+  s1->s2->s3->s4->s5->s6->s7->s8;
+  s2->f2 [style=dashed color="#C62828"]; s3->f3 [style=dashed color="#F9A825"]; s5->f5 [style=dashed color="#C62828"];
+  {rank=same; s2; f2;} {rank=same; s3; f3;} {rank=same; s5; f5;}
+}

@@ -1,0 +1,13 @@
+digraph G {
+  rankdir=LR; nodesep=0.4; ranksep=0.35; pad=0.4;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=14 width=2.4 height=1.4 penwidth=1.5 fillcolor="#E8F5E9"];
+  edge [penwidth=1.8 color="#555555"];
+  label="Flash Sale — Virtual Waiting Room (10M users, 50K seats)"; labelloc=t; fontsize=22; fontname="Helvetica-Bold";
+  q1 [label="1. 10M users\nopen sale page\n→ CDN serves\nstatic page" fillcolor="#E3F2FD"];
+  q2 [label="2. Join queue\n(CAPTCHA)\n→ signed token\nwith position #"];
+  q3 [label="3. Poll every 30 s\nCDN-cached\n\"admitted up to N\"\n(no DB hit)"];
+  q4 [label="4. Controller\nraises N by\n~5,000 / min\nslows if errors rise"];
+  q5 [label="5. Position ≤ N\n→ 15-min\nACCESS token"];
+  q6 [label="6. Gateway allows\nhold / pay only\nwith access token\n→ DB ~100 writes/s" fillcolor="#C8E6C9"];
+  q1->q2->q3->q4->q5->q6;
+}

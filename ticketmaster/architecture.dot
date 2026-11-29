@@ -1,0 +1,43 @@
+digraph G {
+  rankdir=LR; newrank=true; nodesep=0.35; ranksep=0.7; pad=0.4;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=15 penwidth=1.5 margin="0.2,0.12"];
+  edge [fontname="Helvetica" fontsize=12 penwidth=1.6 color="#555555"];
+  label="Ticketmaster — High-Level Architecture"; labelloc=t; fontsize=24; fontname="Helvetica-Bold";
+  subgraph cluster_edge { label="① CLIENT + EDGE"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#F5F9FF"; color="#90CAF9";
+    users [label="Users\nWeb / Mobile" fillcolor="#E3F2FD"];
+    cdn [label="CDN\nstatic pages\nseat layouts\nqueue status" fillcolor="#E3F2FD"];
+    waf [label="WAF +\nBot Protection\nCAPTCHA" fillcolor="#E3F2FD"];
+    gw [label="API Gateway\nauth · rate limit\naccess token" fillcolor="#E3F2FD"];
+  }
+  subgraph cluster_svc { label="② SERVICES"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#F4FBF4"; color="#A5D6A7";
+    ev [label="Event + Search\nService" fillcolor="#C8E6C9"];
+    wr [label="Waiting Room\nService" fillcolor="#C8E6C9"];
+    bk [label="Booking Service\nholds · orders · tickets" fillcolor="#C8E6C9"];
+    pay [label="Payment\nService" fillcolor="#C8E6C9"];
+  }
+  subgraph cluster_data { label="③ DATA"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#FFFDF0"; color="#FFE082";
+    es [label="Elasticsearch" shape=cylinder fillcolor="#FFF9C4"];
+    redis [label="Redis\nqueue counter\nseat-map cache" shape=cylinder fillcolor="#F3E5F5"];
+    db [label="Inventory DB\nPostgreSQL\nsharded by event_id" shape=cylinder fillcolor="#FFF9C4"];
+    stripe [label="Payment Provider\nStripe / Adyen" fillcolor="#ECEFF1"];
+  }
+  subgraph cluster_async { label="④ ASYNC (after commit)"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#FFF8F0"; color="#FFCC80";
+    kafka [label="Kafka\noutbox events" shape=box3d fillcolor="#FFE0B2"];
+    tix [label="Tickets +\nEmail" fillcolor="#FFE0B2"];
+    smap [label="Seat-map\nUpdater" fillcolor="#FFE0B2"];
+    idx [label="Search\nIndexer" fillcolor="#FFE0B2"];
+    sweep [label="Hold Expiry\nSweeper" fillcolor="#FFE0B2"];
+  }
+  users -> cdn -> waf -> gw;
+  gw -> ev [xlabel="browse"]; gw -> wr [xlabel="queue"]; gw -> bk [xlabel="hold / pay"];
+  bk -> pay [constraint=false];
+  {rank=same; ev; wr; bk; pay;}
+  ev -> es; ev -> redis [style=dashed]; wr -> redis;
+  bk -> db [label="atomic txn" penwidth=2.6 color="#2E7D32" fontcolor="#2E7D32"];
+  pay -> stripe;
+  {rank=same; es; redis; db; stripe;}
+  db -> kafka [label="outbox"];
+  kafka -> tix; kafka -> smap; kafka -> idx;
+  sweep -> db [style=dashed xlabel="free expired" constraint=false];
+  {rank=same; tix; smap; idx; sweep;}
+}

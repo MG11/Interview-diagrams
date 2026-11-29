@@ -1,0 +1,50 @@
+digraph G {
+  rankdir=LR; newrank=true; nodesep=0.35; ranksep=0.65; pad=0.4;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=15 penwidth=1.5 margin="0.2,0.12"];
+  edge [fontname="Helvetica" fontsize=12 penwidth=1.6 color="#555555"];
+  label="Notification System — High-Level Architecture"; labelloc=t; fontsize=24; fontname="Helvetica-Bold";
+  subgraph cluster_1 { label="① INGEST"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#F5F9FF"; color="#90CAF9";
+    client [label="Product Services\nOrders · Auth\nMarketing" fillcolor="#E3F2FD"];
+    gw [label="API Gateway\nauth · rate limit" fillcolor="#E3F2FD"];
+    api [label="Notification API\nvalidate\nidempotency" fillcolor="#E3F2FD"];
+  }
+  subgraph cluster_2 { label="② STORE + PLAN"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#FFFDF0"; color="#FFE082";
+    db [label="Notification DB\nPostgreSQL\nrequests · outbox" shape=cylinder fillcolor="#FFF9C4"];
+    relay [label="Outbox\nRelay" fillcolor="#FFF9C4"];
+    planner [label="Planner\nprefs · template\nchannel fan-out" fillcolor="#FFF9C4"];
+    prefs [label="Prefs / Devices\nTemplates\n+ Redis" shape=cylinder fillcolor="#F3E5F5"];
+    sched [label="Scheduler\nscheduled +\nretry jobs" fillcolor="#FFF9C4"];
+  }
+  subgraph cluster_3 { label="③ DELIVER (per channel)"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#F4FBF4"; color="#A5D6A7";
+    qe [label="Email Queue" shape=box3d fillcolor="#FFE0B2"];
+    qs [label="SMS Queue" shape=box3d fillcolor="#FFE0B2"];
+    qp [label="Push Queue" shape=box3d fillcolor="#FFE0B2"];
+    we [label="Email\nWorkers" fillcolor="#C8E6C9"];
+    ws [label="SMS\nWorkers" fillcolor="#C8E6C9"];
+    wp [label="Push\nWorkers" fillcolor="#C8E6C9"];
+    rl [label="Rate Limiter +\nProvider Router" fillcolor="#C8E6C9"];
+    dlq [label="DLQ" shape=box3d fillcolor="#FFCDD2"];
+  }
+  subgraph cluster_4 { label="④ PROVIDERS"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#F7F7F7"; color="#B0BEC5";
+    pe [label="SES / SendGrid" fillcolor="#ECEFF1"];
+    ps [label="Twilio" fillcolor="#ECEFF1"];
+    pp [label="APNs / FCM" fillcolor="#ECEFF1"];
+    hook [label="Webhook Service\ndelivery receipts" fillcolor="#ECEFF1"];
+  }
+  client -> gw [label="1. POST"]; gw -> api;
+  api -> db [label="2. save +\noutbox\n→ 202"];
+  db -> relay [label="3"];
+  relay -> planner [label="4. via Kafka"];
+  planner -> prefs [dir=both style=dashed];
+  planner -> db [xlabel="5. deliveries" constraint=false style=dashed];
+  sched -> db [dir=both style=dashed constraint=false];
+  {rank=same; db; sched;}
+  relay -> qe [xlabel="6. jobs"]; relay -> qs; relay -> qp;
+  {rank=same; qe; qs; qp;}
+  qe -> we; qs -> ws; qp -> wp;
+  we -> rl; ws -> rl; wp -> rl;
+  rl -> dlq [style=dotted color="#C62828" xlabel="retries\nexhausted" fontcolor="#C62828"];
+  rl -> pe; rl -> ps; rl -> pp;
+  {rank=same; pe; ps; pp;}
+  pe -> hook [style=dashed]; ps -> hook [style=dashed]; pp -> hook [style=dashed];
+}
