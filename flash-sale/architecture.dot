@@ -1,0 +1,39 @@
+digraph G {
+  rankdir=LR; newrank=true; nodesep=0.4; ranksep=0.7; pad=0.4;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=15 penwidth=1.5 margin="0.2,0.12"];
+  edge [fontname="Helvetica" fontsize=12 penwidth=1.6 color="#555555"];
+  label="Flash Sale — High-Level Architecture"; labelloc=t; fontsize=24; fontname="Helvetica-Bold";
+  subgraph cluster_edge { label="① EDGE  (absorb + filter)"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#F5F9FF"; color="#90CAF9";
+    users [label="Users\nWeb / Mobile" fillcolor="#E3F2FD"];
+    cdn [label="CDN\nproduct page\ncountdown · images" fillcolor="#E3F2FD"];
+    waf [label="WAF + Bot Defense\nCAPTCHA · device ID\nper-user rate limit" fillcolor="#E3F2FD"];
+    gw [label="API Gateway\nauth · admission cap\nlocal SOLD-OUT flag" fillcolor="#E3F2FD"];
+  }
+  subgraph cluster_fast { label="② FAST PATH  (sale second)"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#F4FBF4"; color="#A5D6A7";
+    res [label="Reservation\nService" fillcolor="#C8E6C9"];
+    redis [label="Redis Cluster\nstock buckets\nbuyers set\natomic Lua" shape=cylinder fillcolor="#F3E5F5"];
+  }
+  subgraph cluster_durable { label="③ DURABLE PATH  (source of truth)"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#FFFDF0"; color="#FFE082";
+    kafka [label="Kafka\nreservations" shape=box3d fillcolor="#FFE0B2"];
+    writer [label="Order Writer\nidempotent" fillcolor="#FFF9C4"];
+    db [label="Inventory + Orders DB\nPostgreSQL\nFINAL authority" shape=cylinder fillcolor="#FFF9C4"];
+  }
+  subgraph cluster_after { label="④ CHECKOUT + ASYNC"; fontname="Helvetica-Bold"; fontsize=15; style="rounded,filled"; fillcolor="#FFF8F0"; color="#FFCC80";
+    co [label="Checkout\nService" fillcolor="#FFE0B2"];
+    pay [label="Payment Provider\nStripe / Adyen" fillcolor="#ECEFF1"];
+    expiry [label="Expiry Worker\nreturn unpaid stock" fillcolor="#FFE0B2"];
+    events [label="Outbox → Kafka\nemail · shipping\nRedis restock" shape=box3d fillcolor="#FFE0B2"];
+  }
+  users -> cdn -> waf -> gw;
+  gw -> res [label="1. Buy"];
+  res -> redis [label="2. DECR\nif > 0" dir=both penwidth=2.6 color="#2E7D32" fontcolor="#2E7D32"];
+  res -> kafka [label="3. winner"];
+  kafka -> writer [label="4"];
+  writer -> db [label="5. conditional\ndecrement" penwidth=2.6 color="#2E7D32" fontcolor="#2E7D32"];
+  db -> co [label="6. pay in\n10 min" dir=back];
+  co -> pay;
+  db -> expiry [dir=back style=dashed label="release\nexpired" color="#F9A825" fontcolor="#F9A825"];
+  db -> events [label="outbox"];
+  {rank=same; co; expiry; events;}
+  redis -> gw [style=dotted color="#C62828" fontcolor="#C62828" label="sold-out broadcast" constraint=false];
+}

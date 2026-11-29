@@ -16,3 +16,9 @@ dot -Tpng -Gdpi=120 file.dot -o file.png
 - [Architecture](notification-system/architecture.png)
 - [Happy path](notification-system/happy-path.png)
 - [Failure handling](notification-system/failure-handling.png)
+
+## Flash Sale
+- [Architecture](flash-sale/architecture.png)
+- [Request funnel](flash-sale/request-funnel.png)
+- [Buy flow](flash-sale/buy-flow.png)
+- [Reservation lifecycle](flash-sale/reservation-lifecycle.png)

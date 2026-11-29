@@ -1,0 +1,20 @@
+digraph G {
+  rankdir=LR; nodesep=0.5; ranksep=0.9; pad=0.4;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=15 width=2.2 height=1.3 penwidth=1.5 fillcolor="#E8F5E9"];
+  edge [penwidth=2.2 color="#2E7D32" fontname="Helvetica-Bold" fontsize=15 fontcolor="#2E7D32"];
+  label="Request Funnel — Turning 1.5M RPS into 10K Orders"; labelloc=t; fontsize=22; fontname="Helvetica-Bold";
+  n0 [label="5M users\n× ~3 clicks\nin 10 s" fillcolor="#E3F2FD"];
+  n1 [label="CDN + WAF\nblock bots\n1 req / 2 s / user"];
+  n2 [label="API Gateway\nSOLD-OUT flag\nadmission cap"];
+  n3 [label="Redis Lua\natomic DECR\n1 per user"];
+  n4 [label="Kafka\nbuffer winners" shape=box3d fillcolor="#FFE0B2"];
+  n5 [label="PostgreSQL\nconditional\ndecrement" shape=cylinder fillcolor="#FFF9C4"];
+  r1 [label="Bots, duplicates\n→ 403 / 429" fillcolor="#FFCDD2"];
+  r2 [label="Over cap or sold out\n→ instant reply\n(no backend call)" fillcolor="#FFCDD2"];
+  r3 [label="Stock = 0 or\nalready bought\n→ Sold out" fillcolor="#FFCDD2"];
+  n0 -> n1 [label="1.5M RPS"]; n1 -> n2 [label="500K RPS"]; n2 -> n3 [label="≤ 50K RPS"];
+  n3 -> n4 [label="10K winners"]; n4 -> n5 [label="~2K writes/s"];
+  edge [color="#C62828" penwidth=1.6 style=dashed];
+  n1 -> r1; n2 -> r2; n3 -> r3;
+  {rank=same; n1; r1;} {rank=same; n2; r2;} {rank=same; n3; r3;}
+}

@@ -1,0 +1,22 @@
+digraph G {
+  rankdir=LR; nodesep=0.45; ranksep=0.35; pad=0.4;
+  node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=14 width=2.3 height=1.4 penwidth=1.5 fillcolor="#E8F5E9"];
+  edge [penwidth=1.8 color="#555555"];
+  label="Buy Flow — Click → Reserve → Pay"; labelloc=t; fontsize=22; fontname="Helvetica-Bold";
+  s1 [label="1. Countdown ends\n(server time)\nclient gets\nsigned sale token" fillcolor="#E3F2FD"];
+  s2 [label="2. Click Buy\ngateway: auth\nrate limit\nsold-out flag"];
+  s3 [label="3. Redis Lua\n(atomic)\nnot bought yet?\nstock > 0? → DECR"];
+  s4 [label="4. Publish to Kafka\n(acks=all)\n→ 202\n\"You're in!\"" fillcolor="#E3F2FD"];
+  s5 [label="5. DB txn\nstock −1 if > 0\nreservation =\nRESERVED (10 min)"];
+  s6 [label="6. User pays\nIdempotency-Key\nprovider authorizes\n+ captures"];
+  s7 [label="7. DB txn\nPAID · order\nCONFIRMED\n+ outbox" fillcolor="#C8E6C9"];
+  s8 [label="8. Kafka →\nemail · shipping\nanalytics" fillcolor="#FFE0B2"];
+  f2 [label="Sold-out flag\n→ instant\n\"Sold out\"" fillcolor="#FFCDD2"];
+  f3 [label="Stock 0 or\nalready bought\n→ Sold out / 409" fillcolor="#FFCDD2"];
+  f5 [label="DB has none\n(Redis drift, rare)\n→ apologize" fillcolor="#FFCDD2"];
+  f6 [label="No payment\nin 10 min\n→ EXPIRED\nstock +1" fillcolor="#FFF9C4"];
+  s1->s2->s3->s4->s5->s6->s7->s8;
+  edge [style=dashed color="#C62828"];
+  s2->f2; s3->f3; s5->f5; s6->f6 [color="#F9A825"];
+  {rank=same; s2; f2;} {rank=same; s3; f3;} {rank=same; s5; f5;} {rank=same; s6; f6;}
+}
