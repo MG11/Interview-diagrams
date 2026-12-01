@@ -27,3 +27,9 @@ dot -Tpng -Gdpi=120 file.dot -o file.png
 ## ACL Expansion
 - [SharePoint search architecture](acl-permissions/architecture.png)
 - [Text diagram (terminal-friendly)](acl-permissions/text-diagram.md)
+
+## Search Engine
+- [Product search architecture](search-engine/architecture.png)
+- [Replay-safe indexing flow](search-engine/indexing-flow.png)
+- [200 ms search flow](search-engine/searching-flow.png)
+- [Text diagrams (terminal-friendly)](search-engine/text-diagrams.md)

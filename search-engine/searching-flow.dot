@@ -1,0 +1,55 @@
+digraph G {
+  rankdir=LR;
+  nodesep=0.45;
+  ranksep=0.62;
+  pad=0.35;
+
+  graph [fontname="Helvetica"];
+  node [
+    shape=box
+    style="rounded,filled"
+    fontname="Helvetica"
+    fontsize=13
+    penwidth=1.4
+    margin="0.14,0.10"
+  ];
+  edge [
+    fontname="Helvetica"
+    fontsize=10
+    penwidth=1.5
+    color="#555555"
+  ];
+
+  label="Search Request — 200 ms Tail-Latency Budget";
+  labelloc=t;
+  fontsize=21;
+  fontname="Helvetica-Bold";
+
+  user [label="User / client\nquery + market\nfilters + cursor" fillcolor="#E3F2FD"];
+  gateway [label="1. Gateway\n20 ms\nauth + limits\npolicy + market" fillcolor="#FFCDD2"];
+  generation [label="2. Generation\nresolve active alias\nvalidate cursor" fillcolor="#EDE7F6"];
+  cache [label="3. Cache\nTTL + scope\ncoalesce misses" fillcolor="#F3E5F5"];
+  lex [label="4. Lexical\nmandatory\n≤100 ms" fillcolor="#FFF9C4"];
+  ann [label="4. Vector/ANN\noptional\n≤100 ms" fillcolor="#F3E5F5"];
+  rank [label="5. Rank + fuse\n40 ms\nfixed candidates\nfacets" fillcolor="#C8E6C9"];
+  cursor [label="6. Results\n20 ms\nmode + cursor\nrequest ID" fillcolor="#C8E6C9"];
+
+  miss [label="Lexical-only mode\nset explicit mode\nno hybrid cache" fillcolor="#FFE0B2"];
+  fail [label="Mandatory lexical down\n503; never empty success" fillcolor="#FFCDD2"];
+
+  user -> gateway [label="GET"];
+  gateway -> generation [label="deadline start"];
+  generation -> cache [label="cache key"];
+  cache -> lex [label="parallel miss"];
+  generation -> ann [label="parallel optional"];
+  lex -> rank [label="candidates"];
+  ann -> rank [label="bounded candidates"];
+  rank -> cursor [label="≤200 ms"];
+  cursor -> user [label="200 / 503"];
+
+  ann -> miss [style=dashed color="#F9A825" label="timeout"];
+  miss -> rank [style=dashed color="#F9A825"];
+  lex -> fail [style=dashed color="#C62828" label="mandatory down"];
+  {rank=same; lex; ann; cache;}
+  {rank=same; miss; fail;}
+}

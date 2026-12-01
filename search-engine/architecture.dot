@@ -1,0 +1,136 @@
+digraph G {
+  rankdir=LR;
+  newrank=true;
+  nodesep=0.38;
+  ranksep=0.72;
+  pad=0.35;
+
+  graph [fontname="Helvetica"];
+  node [
+    shape=box
+    style="rounded,filled"
+    fontname="Helvetica"
+    fontsize=13
+    penwidth=1.4
+    margin="0.14,0.10"
+  ];
+  edge [
+    fontname="Helvetica"
+    fontsize=10
+    penwidth=1.4
+    color="#555555"
+  ];
+
+  label="Product Search Engine — Left-to-Right Architecture";
+  labelloc=t;
+  fontsize=22;
+  fontname="Helvetica-Bold";
+
+  subgraph cluster_authority {
+    label="① AUTHORITY";
+    fontname="Helvetica-Bold";
+    fontsize=14;
+    style="rounded,filled";
+    fillcolor="#F5F9FF";
+    color="#90CAF9";
+
+    catalog [label="Catalog authority\nvariant state\nsource version" shape=cylinder fillcolor="#E3F2FD"];
+    outbox [label="Transactional\noutbox / CDC" fillcolor="#E3F2FD"];
+  }
+
+  subgraph cluster_ingest {
+    label="② INGEST / INDEXING";
+    fontname="Helvetica-Bold";
+    fontsize=14;
+    style="rounded,filled";
+    fillcolor="#F4FBF4";
+    color="#A5D6A7";
+
+    kafka [label="Kafka\nreplayable events\npartition by variant" shape=box3d fillcolor="#FFE0B2"];
+    normalizer [label="Normalizer\nschema + validate\nmarket + analyzers" fillcolor="#C8E6C9"];
+    embeddings [label="Embedding workers\nbounded + versioned\nbest-effort optional" fillcolor="#C8E6C9"];
+    writer [label="Version-aware writer\nnewer wins\nstale no-op\ntombstone-aware" fillcolor="#C8E6C9"];
+  }
+
+  subgraph cluster_indexes {
+    label="③ DERIVED INDEXES";
+    fontname="Helvetica-Bold";
+    fontsize=14;
+    style="rounded,filled";
+    fillcolor="#FFFDF0";
+    color="#FFE082";
+
+    lexical [label="Lexical index\ninverted postings\nfilters + facets" shape=cylinder fillcolor="#FFF9C4"];
+    vector [label="Vector/ANN index\noptional semantic\n768-d embeddings" shape=cylinder fillcolor="#F3E5F5"];
+  }
+
+  subgraph cluster_control {
+    label="④ CONTROL + REBUILD";
+    fontname="Helvetica-Bold";
+    fontsize=14;
+    style="rounded,filled";
+    fillcolor="#FAF8FF";
+    color="#B39DDB";
+
+    snapshot [label="Snapshot + catch-up\nbuild new generation" fillcolor="#EDE7F6"];
+    registry [label="Generation registry\nbuilding → verified\nactive → retired" fillcolor="#EDE7F6"];
+  }
+
+  subgraph cluster_serving {
+    label="⑤ SERVING";
+    fontname="Helvetica-Bold";
+    fontsize=14;
+    style="rounded,filled";
+    fillcolor="#FFF8F8";
+    color="#EF9A9A";
+
+    gateway [label="API gateway\nauth + market\nquery limits" fillcolor="#FFCDD2"];
+    cache [label="Cache / coalescer\nno authorization bypass" fillcolor="#FFCDD2"];
+    lex [label="Lexical retrieval\nmandatory\nbounded deadline" fillcolor="#FFCDD2"];
+    ann [label="Vector retrieval\noptional\nbounded deadline" fillcolor="#F3E5F5"];
+    fusion [label="Fusion + ranker\nfixed candidate set\nfacets + cursor" fillcolor="#FFCDD2"];
+  }
+
+  subgraph cluster_ops {
+    label="⑥ OPERATIONS";
+    fontname="Helvetica-Bold";
+    fontsize=14;
+    style="rounded,filled";
+    fillcolor="#FAFAFA";
+    color="#BDBDBD";
+
+    telemetry [label="Telemetry\nlag · p99 · stale\nquality · cost" fillcolor="#ECEFF1"];
+    dlq [label="DLQ / quarantine\nrepair + replay" fillcolor="#ECEFF1"];
+  }
+
+  catalog -> outbox [label="commit"];
+  outbox -> kafka [label="publish"];
+  kafka -> normalizer [label="consume"];
+  normalizer -> embeddings [label="canonical text"];
+  embeddings -> writer [label="version-tagged vector"];
+  normalizer -> writer [label="lexical document"];
+  writer -> lexical [label="conditional write"];
+  writer -> vector [label="conditional write"];
+  kafka -> snapshot [style=dashed constraint=false label="replay"];
+  snapshot -> registry [label="verified generation"];
+  registry -> gateway [label="active alias"];
+  lexical -> registry [style=dashed constraint=false];
+  vector -> registry [style=dashed constraint=false];
+
+  gateway -> cache [label="normalized key"];
+  cache -> lex [label="miss" dir=both];
+  lex -> fusion [label="candidates"];
+  gateway -> ann [label="parallel optional"];
+  ann -> fusion [label="candidates"];
+  fusion -> gateway [label="results"];
+  gateway -> telemetry [style=dashed constraint=false];
+  kafka -> dlq [style=dashed constraint=false label="poison / repair"];
+  writer -> telemetry [style=dashed constraint=false];
+
+  invariant [label="INVARIANTS\nnever wider eligibility\nnever stale overwrite\nnewer tombstone wins" shape=note fillcolor="#FFFDE7"];
+  catalog -> invariant [style=dotted constraint=false arrowhead=none];
+  invariant -> fusion [style=dotted constraint=false arrowhead=none];
+
+  {rank=same; lex; ann; cache;}
+  {rank=same; telemetry; dlq;}
+}

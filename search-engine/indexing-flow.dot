@@ -1,0 +1,53 @@
+digraph G {
+  rankdir=LR;
+  nodesep=0.45;
+  ranksep=0.62;
+  pad=0.35;
+
+  graph [fontname="Helvetica"];
+  node [
+    shape=box
+    style="rounded,filled"
+    fontname="Helvetica"
+    fontsize=13
+    penwidth=1.4
+    margin="0.14,0.10"
+  ];
+  edge [
+    fontname="Helvetica"
+    fontsize=10
+    penwidth=1.5
+    color="#555555"
+  ];
+
+  label="Catalog Mutation — Replay-Safe Indexing Flow";
+  labelloc=t;
+  fontsize=21;
+  fontname="Helvetica-Bold";
+
+  catalog [label="1. Catalog commits\nmutant state\nsource_version" fillcolor="#E3F2FD"];
+  outbox [label="2. Outbox / CDC\nsame commit boundary" fillcolor="#E3F2FD"];
+  kafka [label="3. Kafka\nacks=all\nreplayable" shape=box3d fillcolor="#FFE0B2"];
+  normalize [label="4. Normalize\nvalidate schema\nmarket + analyzer" fillcolor="#C8E6C9"];
+  compare [label="5. Version compare\nvariant_id\nsource_version" fillcolor="#FFF9C4"];
+  sink [label="6. Conditional sink write\natomic external version" fillcolor="#C8E6C9"];
+  ack [label="7. Commit Kafka offset\nonly after sink ACK" fillcolor="#C8E6C9"];
+
+  stale [label="Stale / duplicate\nNO-OP" fillcolor="#FFCDD2"];
+  tomb [label="Delete / restriction\nretain tombstone\nhigh source_version" fillcolor="#FFCDD2"];
+  dlq [label="Poison record\nDLQ + owner\nrepair + replay" fillcolor="#FFCDD2"];
+
+  catalog -> outbox [label="commit"];
+  outbox -> kafka [label="publish"];
+  kafka -> normalize [label="at-least-once"];
+  normalize -> compare [label="schema-valid"];
+  compare -> sink [label="newer"];
+  sink -> ack [label="durable"];
+  compare -> stale [style=dashed color="#C62828" label="older"];
+  sink -> tomb [style=dashed color="#C62828" label="delete"];
+  normalize -> dlq [style=dashed color="#C62828" label="invalid"];
+  stale -> ack [style=dashed color="#C62828" constraint=false];
+  tomb -> ack [style=dashed color="#C62828" constraint=false];
+
+  {rank=same; stale; tomb; dlq;}
+}
