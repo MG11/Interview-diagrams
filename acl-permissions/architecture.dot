@@ -1,0 +1,117 @@
+digraph G {
+  rankdir=LR;
+  newrank=true;
+  nodesep=0.45;
+  ranksep=0.65;
+  pad=0.35;
+
+  node [
+    shape=box
+    style="rounded,filled"
+    fontname="Helvetica"
+    fontsize=14
+    penwidth=1.4
+    margin="0.16,0.10"
+  ];
+  edge [
+    fontname="Helvetica"
+    fontsize=11
+    penwidth=1.5
+    color="#555555"
+  ];
+
+  label="ACL Expansion — SharePoint Search Architecture";
+  labelloc=t;
+  fontsize=22;
+  fontname="Helvetica-Bold";
+
+  subgraph cluster_sources {
+    label="SOURCES";
+    fontname="Helvetica-Bold";
+    fontsize=15;
+    style="rounded,filled";
+    fillcolor="#F5F9FF";
+    color="#90CAF9";
+
+    sp [label="SharePoint content DB\n+ change log" shape=cylinder fillcolor="#E3F2FD"];
+    change [label="Site-admin group change\nadd / remove member" fillcolor="#E3F2FD"];
+  }
+
+  subgraph cluster_pipeline {
+    label="INDEXING PIPELINE (my team)";
+    fontname="Helvetica-Bold";
+    fontsize=15;
+    style="rounded,filled";
+    fillcolor="#F4FBF4";
+    color="#A5D6A7";
+
+    processor [label="Change processor\nclassify change\nchoose old / new path" fillcolor="#C8E6C9"];
+    eligibility [label="Eligibility +\nenablement" fillcolor="#C8E6C9"];
+    acl [label="ACL builder\ngroup IDs or\nexpanded users" fillcolor="#C8E6C9"];
+    sync [label="Group sync\nfind / create\nadd / remove" fillcolor="#C8E6C9"];
+    submit [label="Document submit\npermission-only ACL" fillcolor="#C8E6C9"];
+  }
+
+  subgraph cluster_state {
+    label="PERSISTED STATE";
+    fontname="Helvetica-Bold";
+    fontsize=15;
+    style="rounded,filled";
+    fillcolor="#FFFDF0";
+    color="#FFE082";
+
+    config [label="Per-tenant config\nenabled sites\ngroup budget\nstop flag" shape=cylinder fillcolor="#FFF9C4"];
+    crawl [label="Crawl state DB\nsite flags\ndelayed queue\ngroup directory IDs" shape=cylinder fillcolor="#FFF9C4"];
+  }
+
+  subgraph cluster_partner {
+    label="PARTNER SERVICES";
+    fontname="Helvetica-Bold";
+    fontsize=15;
+    style="rounded,filled";
+    fillcolor="#FFF8F0";
+    color="#FFCC80";
+
+    directory [label="Directory API\nfind · create\nsync members" fillcolor="#FFE0B2"];
+    light [label="Directory\nlightweight groups\n+ membership" shape=cylinder fillcolor="#F3E5F5"];
+    index [label="Search index\ndocuments\n+ ACLs" shape=cylinder fillcolor="#ECEFF1"];
+  }
+
+  subgraph cluster_query {
+    label="QUERY / SECURITY TRIMMING";
+    fontname="Helvetica-Bold";
+    fontsize=15;
+    style="rounded,filled";
+    fillcolor="#FFF8F8";
+    color="#EF9A9A";
+
+    user [label="User query\nidentity claims\nuser + group IDs" fillcolor="#FFCDD2"];
+    search [label="Search service\nmatch claims\nto document ACL" fillcolor="#FFCDD2"];
+  }
+
+  sp -> processor [label="document / group changes"];
+  change -> processor [label="membership change"];
+  processor -> eligibility [label="site group change"];
+  eligibility -> config [label="read / write"];
+  eligibility -> crawl [label="read state"];
+  config -> eligibility [dir=back style=dashed];
+  processor -> acl [label="build ACL"];
+  processor -> sync [label="group lifecycle"];
+  acl -> submit [label="old expanded ACL\nor one group ID"];
+  sync -> directory [label="diff + batch"];
+  directory -> light [label="find / create\nadd / remove"];
+  crawl -> sync [style=dashed label="recoverable state"];
+  submit -> index [label="permission-only update"];
+
+  user -> search [label="1. query"];
+  search -> index [dir=both label="2. candidate docs\n3. trim"];
+  light -> search [style=dashed label="resolve groups"];
+  search -> user [style=dashed label="authorized results"];
+
+  old [label="BEFORE\n1 membership change\n→ O(documents) writes" fillcolor="#FFCDD2"];
+  new [label="AFTER\n1 membership change\n→ O(1) group update" fillcolor="#C8E6C9"];
+  old -> new [label="inline enablement" penwidth=2.5 color="#2E7D32" fontcolor="#2E7D32"];
+
+  {rank=same; sp; change;}
+  {rank=same; old; new;}
+}
