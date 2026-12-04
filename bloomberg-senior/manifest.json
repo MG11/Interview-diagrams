@@ -1,0 +1,2891 @@
+{
+ "C01/board-rounds.png": {
+  "kind": "flowchart",
+  "sha256": "507b034e4fce65b631e91560b4b173a5ecaa9993dbb212ecffad2daa4adbb1a8",
+  "size": [
+   1702,
+   540
+  ],
+  "title": "2D board rounds: mark, crush, gravity"
+ },
+ "C01/removal-rules.png": {
+  "kind": "flowchart",
+  "sha256": "208f689059fd66a397858e07501b483f748563f61681e27a002033f5e8b2dcd4",
+  "size": [
+   1104,
+   786
+  ],
+  "title": "Three removal rules on abbbaaa with k = 3"
+ },
+ "C01/stack-state.png": {
+  "kind": "flowchart",
+  "sha256": "8086530d9565c08858aeef83ef7092f0ca325f931b071831b7b225d7864614a8",
+  "size": [
+   3168,
+   482
+  ],
+  "title": "Stack of runs: merge with the exposed top, drop at k"
+ },
+ "C02/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "8f37056895b2e8d13709fa8bd04eac0d4c189cecc2b5f4bd278b9c3f09debee6",
+  "size": [
+   908,
+   1654
+  ],
+  "title": "Parse tree: Repeat nodes and the Node union"
+ },
+ "C02/sample-tree.png": {
+  "kind": "flowchart",
+  "sha256": "f8c3ea01a182af7fba99a32ea88e587fb2e28b4d279f8ca31e5fdbb2d751a323",
+  "size": [
+   1488,
+   818
+  ],
+  "title": "Parse tree of 2{a3(b)}c with exact lengths"
+ },
+ "C02/stack-frames.png": {
+  "kind": "flowchart",
+  "sha256": "9fe589fe21a3fc8c4d36aeae81616d70f0a851ac9a42e927288371577675697f",
+  "size": [
+   2174,
+   1364
+  ],
+  "title": "Per-character dispatch of the stack decoder"
+ },
+ "C03/approach.png": {
+  "kind": "flowchart",
+  "sha256": "ff5a5e94e1d8099b00de74dc0063e97b5387b33531088820f1b537ab7d38aea5",
+  "size": [
+   2912,
+   734
+  ],
+  "title": "Policies for raw words, then rank-tuple comparison"
+ },
+ "C03/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "1258c00833bdedcb8d2e174b732b6fe8dc39bacd5866de68b8b9ac3239c09132",
+  "size": [
+   1832,
+   1520
+  ],
+  "title": "AlphabetOrder, Tokenizer, policy and error types"
+ },
+ "C03/lattice.png": {
+  "kind": "flowchart",
+  "sha256": "bbdd1d1bdde95969b64c3481939fa0cb83e72ca64cac982cac2d88dc8693f210",
+  "size": [
+   1666,
+   388
+  ],
+  "title": "Parse lattice for abc over symbols a, ab, bc"
+ },
+ "C04/approach.png": {
+  "kind": "flowchart",
+  "sha256": "4a1046ffc029e5c8bb5dfe528a538268aa2e53ba5787b9739945b645205818b4",
+  "size": [
+   3098,
+   778
+  ],
+  "title": "Two pointers with skip and case rules"
+ },
+ "C04/one-deletion.png": {
+  "kind": "flowchart",
+  "sha256": "e2c73e52cd66933d57d286363e080f3f7a052b69d9255c1d3e83557bce54910c",
+  "size": [
+   2330,
+   422
+  ],
+  "title": "One deletion: branch once at the first mismatch"
+ },
+ "C05/approach.png": {
+  "kind": "flowchart",
+  "sha256": "8d2fbed607c68c8359e3a74dded4cd286ea0656ab7cefcc1291f60360ca56a10",
+  "size": [
+   1088,
+   832
+  ],
+  "title": "One source of truth, three query strategies"
+ },
+ "C05/choose-structure.png": {
+  "kind": "flowchart",
+  "sha256": "197da42140045b3342eddf1fac01db4c75ed949ce06551ec5673e99465fa6b1b",
+  "size": [
+   1664,
+   776
+  ],
+  "title": "Pick a board from score range and read/write mix"
+ },
+ "C05/classes.png": {
+  "kind": "classDiagram",
+  "sha256": "335d383dadb08a04187755baf36c3a7f7b33ac0ab66d5f12d3fa33226aafbae4",
+  "size": [
+   1572,
+   1120
+  ],
+  "title": "One protocol, three boards; buckets own two Fenwick trees"
+ },
+ "C06/approach.png": {
+  "kind": "flowchart",
+  "sha256": "6efeab293fe90c9b1e3a9b715a0e26b839f0b8dc4497118232815780368a8d89",
+  "size": [
+   1632,
+   1066
+  ],
+  "title": "BFS shares one tuple per level; linking needs no queue"
+ },
+ "C06/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "51b0277de2c1f68b59d4214d7a7c6d37f0cb94df3cdc4cc513ca7fa86d7f669c",
+  "size": [
+   1886,
+   492
+  ],
+  "title": "Node links and the two passes that fill them"
+ },
+ "C06/output-forms.png": {
+  "kind": "flowchart",
+  "sha256": "8f33b387763e7931ce7ed79b2ba3d753a84d7e9dec0c2b2c3a8a560480e75fc5",
+  "size": [
+   720,
+   876
+  ],
+  "title": "Output size decides the design (perfect tree, n = 10^6)"
+ },
+ "C06/sample-tree.png": {
+  "kind": "flowchart",
+  "sha256": "5fef2a9c6b5d4215c677d03b7d927d484ffd2de5de3d5f4017ccb4b573558693",
+  "size": [
+   2252,
+   794
+  ],
+  "title": "Sample tree by depth: shared tuples and next links"
+ },
+ "C07/method-choice.png": {
+  "kind": "flowchart",
+  "sha256": "d9827f441fd42234414ace8e3e26d7538998e206b2610f7d07dd0dfcef40dabb",
+  "size": [
+   1198,
+   960
+  ],
+  "title": "Choosing a cloning method"
+ },
+ "C07/node-model.png": {
+  "kind": "classDiagram",
+  "sha256": "33a23f7dba2fa98df63d44cee584a7d9626ba30cd37c17a6ee586c98c8c971c5",
+  "size": [
+   548,
+   994
+  ],
+  "title": "Node and GraphNode models"
+ },
+ "C07/woven-state.png": {
+  "kind": "flowchart",
+  "sha256": "8437cae147fa6a1c15c7fd5751fde5ded8e77dc79e2f2fd2d24abf94629af9a1",
+  "size": [
+   2296,
+   482
+  ],
+  "title": "Interleaved list after passes 1 and 2"
+ },
+ "C08/stack-classes.png": {
+  "kind": "classDiagram",
+  "sha256": "51c646e8e9eddd77258acdff43b23bc8a11222e7520ffed226d7c22c42b48bb9",
+  "size": [
+   1858,
+   1562
+  ],
+  "title": "Min-stack variants and follow-up structures"
+ },
+ "C08/stored-state.png": {
+  "kind": "flowchart",
+  "sha256": "6759d1c834d98c12ef323ec7f0a470de1655d67b19bf7dfb96d8e3053f19c135",
+  "size": [
+   1136,
+   912
+  ],
+  "title": "Stored state after push 3, 1, 1"
+ },
+ "C09/exit-validation.png": {
+  "kind": "flowchart",
+  "sha256": "2d62ef66b3c738106a7a13ac510906ebd7a01f925315895e18f0b197d3e5e962",
+  "size": [
+   2422,
+   658
+  ],
+  "title": "Exit validates everything before mutating"
+ },
+ "C09/transit-classes.png": {
+  "kind": "classDiagram",
+  "sha256": "824b68ce48f6a3d82cea31487d2b7eb1501ca13c712c114e59ae425798473f1d",
+  "size": [
+   3006,
+   624
+  ],
+  "title": "Classes and the brute-force oracle"
+ },
+ "C09/transit-production.png": {
+  "kind": "flowchart",
+  "sha256": "a7453cf3eecc4eff4ee3ea28b3c837bdc95f9078e9668ea3ac99a78c6d9956cd",
+  "size": [
+   2534,
+   216
+  ],
+  "title": "Production sketch (Assumption: generic design)"
+ },
+ "C10/kosaraju-passes.png": {
+  "kind": "flowchart",
+  "sha256": "d76012db10d9ef07bedeb2195c651d85b4cd6ff3bde946ffe6ea98e87b65923e",
+  "size": [
+   2256,
+   412
+  ],
+  "title": "Two iterative passes"
+ },
+ "C10/scc-example.png": {
+  "kind": "flowchart",
+  "sha256": "6375ccbcbe9d20e2f6cb07b14bb3d8751902ae22b633ca745ddb28dd0c271cd4",
+  "size": [
+   1616,
+   372
+  ],
+  "title": "Example graph, its SCCs and condensation edges"
+ },
+ "C11/approach.png": {
+  "kind": "flowchart",
+  "sha256": "bbe063efb6977a7e39cf8de663135b4eb27d336c501b1ce795bd77623e9bbf74",
+  "size": [
+   2760,
+   1122
+  ],
+  "title": "get and put decision paths"
+ },
+ "C11/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "42986ea3cfdc0ff42057534dcb2f0fde6b23abb6792ecfc01319425805dd1f5f",
+  "size": [
+   2102,
+   1872
+  ],
+  "title": "Interface, implementations and wrappers"
+ },
+ "C11/state.png": {
+  "kind": "flowchart",
+  "sha256": "dbf2f714480cc667887e2ffab8c0271557a50a0394f781ade601a6d5fecd4df3",
+  "size": [
+   1866,
+   466
+  ],
+  "title": "Sample state: capacity 2 after put 10, put 20, get 10"
+ },
+ "C12/approach.png": {
+  "kind": "flowchart",
+  "sha256": "2a79600282022bf487be2223631710810c3c1daa163235edd5e22596c67e96d2",
+  "size": [
+   2912,
+   640
+  ],
+  "title": "One-pass complement lookup"
+ },
+ "C12/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "60ba04f52df818641acc53144b1e1f956e56121fdb0dd1dc23c319aa6ade58dd",
+  "size": [
+   1164,
+   806
+  ],
+  "title": "Streaming variants behind one protocol"
+ },
+ "C13/approach.png": {
+  "kind": "flowchart",
+  "sha256": "534fd10957566601f7f78a22d900a9df97828b5ef6b8a306cfe28abf141b6083",
+  "size": [
+   2362,
+   740
+  ],
+  "title": "Two pointers converging on a sorted array"
+ },
+ "C13/elimination.png": {
+  "kind": "flowchart",
+  "sha256": "b5dd838a943d1b41934c7dbff122595943d5cbce90c19bb5c37c3d6b582cc6c4",
+  "size": [
+   1990,
+   808
+  ],
+  "title": "Pointer moves on the sample, target 10"
+ },
+ "C13/three-sum.png": {
+  "kind": "flowchart",
+  "sha256": "3b8887788ae6d746493132f34d3547f53e17f066cfd164b9fcc18c450f58ebad",
+  "size": [
+   2320,
+   524
+  ],
+  "title": "3Sum as repeated two-pointer scans"
+ },
+ "C14/k-way-heap.png": {
+  "kind": "flowchart",
+  "sha256": "2f83db15f54c4ba75b70f5198249b98fe70c3b773f7c7754e28386bf60c1db93",
+  "size": [
+   2330,
+   722
+  ],
+  "title": "k-way merge with a min-heap and a tie-breaker"
+ },
+ "C14/pairwise-rounds.png": {
+  "kind": "flowchart",
+  "sha256": "b7afd282b76563fc80dfcb7802fd0e9af1602f8a0a8e24763b06b04832d4b40e",
+  "size": [
+   1872,
+   754
+  ],
+  "title": "Divide and conquer for k = 5 lists"
+ },
+ "C14/two-way-merge.png": {
+  "kind": "flowchart",
+  "sha256": "0e881ae12bf8bae05662120bc4b186fc9b6a805cafbb797bcfeeb70f731fc221",
+  "size": [
+   2596,
+   712
+  ],
+  "title": "Iterative two-way merge with a dummy head"
+ },
+ "C15/approach.png": {
+  "kind": "flowchart",
+  "sha256": "a4c06bfd93e9c55f41601b90e8a706c5acf090f21882bd12dd74deb7de9e21b8",
+  "size": [
+   2882,
+   1240
+  ],
+  "title": "BFS level batches, with the right-first DFS alternative"
+ },
+ "C15/sample-tree.png": {
+  "kind": "flowchart",
+  "sha256": "87586152012025e78855e602de5dcd1bdc4548ba35850e3ba94a235823f22cec",
+  "size": [
+   1790,
+   606
+  ],
+  "title": "Dry-run tree: highlighted nodes form the right view"
+ },
+ "C16/classes.png": {
+  "kind": "classDiagram",
+  "sha256": "c0330bbe8dd558e6e446014db840d5191194f33e985f94ddb08ac42da34e7a48",
+  "size": [
+   1912,
+   1076
+  ],
+  "title": "The answer, the duplicates extension and the lock wrapper"
+ },
+ "C16/swap-remove.png": {
+  "kind": "flowchart",
+  "sha256": "d430c2987e59d8f8a598e2a3387626026eeaf3055f784d51788c15d78694ee77",
+  "size": [
+   2470,
+   594
+  ],
+  "title": "remove(v) fills the hole with the last value"
+ },
+ "C17/approach.png": {
+  "kind": "flowchart",
+  "sha256": "afa15e09ee70dc209ab3200e9ba233034488176efe18e90ab5839b7fa1d29519",
+  "size": [
+   2206,
+   2224
+  ],
+  "title": "Iterative DFS with a path-local visited set and reverse-BFS pruning"
+ },
+ "C17/flight-sample.png": {
+  "kind": "flowchart",
+  "sha256": "657a4a6f636cb83e51c07c96bae57e3520629c27851ad763138f5be755f64ebd",
+  "size": [
+   1648,
+   384
+  ],
+  "title": "Sample flights: BOM and DEL fly both ways, GOI is a dead end"
+ },
+ "C18/approach.png": {
+  "kind": "flowchart",
+  "sha256": "222b9e9b0f0662c61b2626ece0905b57828be4263d9d551f9ecdfa8f487a4831",
+  "size": [
+   2560,
+   590
+  ],
+  "title": "Aggregate per ticker, then select with a size-N heap"
+ },
+ "C18/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "6afcfd243740dc43cf0f762e000f23788fa919d88c4718c3f3b486c82689f7a5",
+  "size": [
+   2432,
+   1434
+  ],
+  "title": "Cumulative, streaming and windowed books"
+ },
+ "C18/lazy-heap.png": {
+  "kind": "flowchart",
+  "sha256": "2e09fc61e589f7de1cd1dadd02ab6f708057ef5fb2f0ab760b00ac47ca16fcbb",
+  "size": [
+   2780,
+   924
+  ],
+  "title": "Streaming reads with a lazy-deletion max-heap"
+ },
+ "C19/approach.png": {
+  "kind": "flowchart",
+  "sha256": "65fdc93eb3e8e1a257f5c0c5557040bd2e9e1d8c339d3c354200353f766aeb36",
+  "size": [
+   1920,
+   3220
+  ],
+  "title": "One pass: stack of open brackets plus a running maximum"
+ },
+ "C19/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "bb8c826d6dc1478927d8d61803935edc8a43a074ebda246bd771d16c3a44fdfe",
+  "size": [
+   1456,
+   676
+  ],
+  "title": "Error type, input policy and extraction functions"
+ },
+ "C19/readings.png": {
+  "kind": "flowchart",
+  "sha256": "8ed9909bedd34b7a973da4b3153e028cbc6c45c6b3513b8787dcec0239853138",
+  "size": [
+   1488,
+   406
+  ],
+  "title": "Global deepest versus every leaf for (a(b)c)(d)"
+ },
+ "C20/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "0aff4530e37d9f4daba5127881ed1ef48d5b7f48322f03cee8b80397fbc47e63",
+  "size": [
+   1892,
+   806
+  ],
+  "title": "MetroNetwork and its value objects"
+ },
+ "C20/sample-network.png": {
+  "kind": "flowchart",
+  "sha256": "bb0f4f897c93107ba502241fd1b0e709d4a8ab476f9c23ddfa5db0112cb66321",
+  "size": [
+   2048,
+   308
+  ],
+  "title": "Sample network used in the dry run (line, minutes)"
+ },
+ "C20/state-search.png": {
+  "kind": "flowchart",
+  "sha256": "c2016895d4494c0bcbb71a330ce5fded1085edcc4409d74e44fd5e1f7cf8ec7d",
+  "size": [
+   3066,
+   1010
+  ],
+  "title": "State-space search shared by 0-1 BFS and Dijkstra"
+ },
+ "C21/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "9324445b123b23de8492635a7b7b562d7f935d61d9b94449b2a95bfa93596cc4",
+  "size": [
+   3168,
+   524
+  ],
+  "title": "Sea mock, Point and the ShipCounter solver"
+ },
+ "C21/dry-run-tree.png": {
+  "kind": "flowchart",
+  "sha256": "0c4cd427651a76a290bd21fd0adee5d6f01608590f7131df3cfcad17397d9e0d",
+  "size": [
+   1184,
+   1426
+  ],
+  "title": "Calls on the 4 x 4 sample with ships at (1,0) and (3,3)"
+ },
+ "C21/quadrant-recursion.png": {
+  "kind": "flowchart",
+  "sha256": "7df35015465f88375e3ead9955a57d4d8c04075eacd26b8a3e0bc9a73674c64d",
+  "size": [
+   1974,
+   2262
+  ],
+  "title": "Pruned quadrant recursion with last-part inference"
+ },
+ "C22/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "f2fa498db619795c18c4c2eb05cab8e368b13df27ddd4b914ded2ccbb2987f8f",
+  "size": [
+   2976,
+   736
+  ],
+  "title": "Accessors and search functions"
+ },
+ "C22/sample-mountain.png": {
+  "kind": "flowchart",
+  "sha256": "abec9b2c2f4d0fcd7eb348dfe9fdaee245289876b75d52db955f0c1419c01da2",
+  "size": [
+   2360,
+   272
+  ],
+  "title": "Sample [1, 3, 8, 12, 8, 2] split at the peak; target 8 hits both runs"
+ },
+ "C22/three-searches.png": {
+  "kind": "flowchart",
+  "sha256": "e4aebb055239a8b5f420a98a2e7afd5560b82d481b5fd3e1333a59fb2ba7b68a",
+  "size": [
+   2850,
+   568
+  ],
+  "title": "Three binary searches: peak, ascending run, descending run"
+ },
+ "C23/approach.png": {
+  "kind": "flowchart",
+  "sha256": "6addeb13101cd7ede1d1508b3d9fc53aaab226078a62d918ae362d8f76de5968",
+  "size": [
+   1376,
+   2652
+  ],
+  "title": "One pass with a stack of unmatched '(' indices"
+ },
+ "C23/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "0f84ef0d7d956fa673f81d928ea53068a92979f463bd3d45a3012c42fead789b",
+  "size": [
+   1742,
+   492
+  ],
+  "title": "StreamingParenFixer next to the batch functions"
+ },
+ "C23/streaming.png": {
+  "kind": "flowchart",
+  "sha256": "860df08b2fb1579af21349db9175f9747accbdcff4ee19567129554c75533dcf",
+  "size": [
+   3022,
+   620
+  ],
+  "title": "Streaming fixer: emit text once no earlier '(' is pending"
+ },
+ "C24/approach.png": {
+  "kind": "flowchart",
+  "sha256": "5ece5cb7efa781c0851716e051ae917fa24a5b6f6cb4c46b9ceb7ceb0b54fae1",
+  "size": [
+   3168,
+   488
+  ],
+  "title": "Batch check: group, sort, sliding window"
+ },
+ "C24/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "d712ffe90613428166bb63c5895cccaa44bcaa77773c0d469750525566876a4e",
+  "size": [
+   1596,
+   850
+  ],
+  "title": "Records, rules and the streaming screener"
+ },
+ "C24/streaming.png": {
+  "kind": "flowchart",
+  "sha256": "6a085b76acf64601b12fcb6d0118c9b1cb58ac4507821839c30015a25c75ef7a",
+  "size": [
+   2854,
+   462
+  ],
+  "title": "Streaming: watermark, late side output, eviction"
+ },
+ "C25/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "bd1562bf53f365ea907855f10fa39175e0b939728af74450624760b98a803a69",
+  "size": [
+   1208,
+   1030
+  ],
+  "title": "Cluster graph and division graph model"
+ },
+ "C25/weighted-dag.png": {
+  "kind": "flowchart",
+  "sha256": "477ab680a1944e5b17e941914a635540ae2bfc5cd2328b81b79e6ddfc383260d",
+  "size": [
+   1854,
+   516
+  ],
+  "title": "Original example: normalized weights and leaf shares"
+ },
+ "C26/approach.png": {
+  "kind": "flowchart",
+  "sha256": "665720e712cc8fb843741fdb0c4a031b10278808ac898d82940b4f3727a94a3e",
+  "size": [
+   2860,
+   696
+  ],
+  "title": "Validate, clamp, sort and sweep for merge and free time"
+ },
+ "C26/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "9f34eb810f8c5657b18331dc22d5192787ca04cc216e3dfd0730d210babb3e89",
+  "size": [
+   1206,
+   998
+  ],
+  "title": "BusyCalendar state and the batch interval API"
+ },
+ "C26/heap-merge.png": {
+  "kind": "flowchart",
+  "sha256": "8d0d1d6982fa0e22da4210b7e7776300bcb26b8c9acbb6a2614e6b4e2f7bb099",
+  "size": [
+   2534,
+   606
+  ],
+  "title": "Common free time: k-way heap merge of sorted schedules"
+ },
+ "C27/approach.png": {
+  "kind": "flowchart",
+  "sha256": "2985044822e4f5400a0696e6e3dce4d80adfbe9913f9909e89d0ec997dd46e70",
+  "size": [
+   1954,
+   760
+  ],
+  "title": "Two pointers: settle the side with the lower maximum"
+ },
+ "C27/heap-2d.png": {
+  "kind": "flowchart",
+  "sha256": "ca9b76756e8ccefb9cda8d38a06c41e6e781452e9b4358b2efc689e806d3f898",
+  "size": [
+   2110,
+   596
+  ],
+  "title": "Follow-up 2D: min-heap best-first fill from the border"
+ },
+ "C27/sample-bars.png": {
+  "kind": "flowchart",
+  "sha256": "2e5c15f4752968666fd09b5ccc3c1d4801ffbc582567e460ce0b53c94747df1e",
+  "size": [
+   1872,
+   216
+  ],
+  "title": "Water level min(L, R) per bar for heights 4 1 3 0 2"
+ },
+ "C28/approach.png": {
+  "kind": "flowchart",
+  "sha256": "8482aad5dc54b17bad6c2b66c385b178c6dfbf7e8a060710198b740774b3dc4e",
+  "size": [
+   2848,
+   560
+  ],
+  "title": "Prune with reachability, then memoize on the start index"
+ },
+ "C28/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "a4dc8e8680b04fc14be697ab512ec9806bd64db0cfe7662f42472a644bdae380",
+  "size": [
+   1544,
+   614
+  ],
+  "title": "TrieNode schema and the functions that walk it"
+ },
+ "C28/segmentation-dag.png": {
+  "kind": "flowchart",
+  "sha256": "fefab1262b2c8bfbd18c0884480d8681d4ebf5f1a8b55ca8fb039ba003f396c0",
+  "size": [
+   2522,
+   536
+  ],
+  "title": "Cut DAG for netincome; the dead cut 6 is pruned"
+ },
+ "C28/trie.png": {
+  "kind": "flowchart",
+  "sha256": "0cb5b1430312c97b896b1f168d8994ce60ba6e0a1214c0f183158edcd1a2bc3c",
+  "size": [
+   2510,
+   644
+  ],
+  "title": "Trie for the sample dictionary; blue nodes end a word"
+ },
+ "C29/approach.png": {
+  "kind": "flowchart",
+  "sha256": "1a43a0c20b8fb9831a95a46b3ec450ae26a950b1af9b6557d5583db19729889e",
+  "size": [
+   2988,
+   1156
+  ],
+  "title": "Superset recommendation with rarest-first intersection"
+ },
+ "C29/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "5e903ae5336f6844fb373f817f0b5677eb697ed34b21e042f5f5745719091e8e",
+  "size": [
+   1638,
+   1054
+  ],
+  "title": "Playlist, LibraryIndex and Recommender"
+ },
+ "C30/approach.png": {
+  "kind": "flowchart",
+  "sha256": "c4179028227ec0b0ad03639105b0846a12a7acf029ef1be5d4d3a05a5db7785b",
+  "size": [
+   1168,
+   2188
+  ],
+  "title": "From sorted words to a letter order"
+ },
+ "C30/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "8185377c2cfa7c6eb942263e9c47d42ec35ad610bd8dadbc9f84803982ecb329",
+  "size": [
+   1410,
+   604
+  ],
+  "title": "AlienOrder result and InconsistentOrderError"
+ },
+ "C30/letter-graph.png": {
+  "kind": "flowchart",
+  "sha256": "a9016fe79b44c2127e61e9989a19c8a68dbaa570279949ff1cac3c2ab46283f7",
+  "size": [
+   1058,
+   336
+  ],
+  "title": "Letter graph for the dry-run words"
+ },
+ "C31/method-choice.png": {
+  "kind": "flowchart",
+  "sha256": "c021402bf0842b4d24e030bff12f84c761858c956e163c03b0c47392f5669101",
+  "size": [
+   1236,
+   1396
+  ],
+  "title": "Choosing a Fibonacci method"
+ },
+ "C31/recursion-tree.png": {
+  "kind": "flowchart",
+  "sha256": "f2913047f2792cfd243c4524fc5ed662d1b4e86f4fe1ecb89bd168df82056094",
+  "size": [
+   1872,
+   1164
+  ],
+  "title": "Naive recursion tree for F(5): 15 calls"
+ },
+ "C32/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "f99b55c3508f7cb6b592456ec9e9ece9a4ce1a669f36e72af0fb5d557f29f572",
+  "size": [
+   1418,
+   1748
+  ],
+  "title": "SnakeGame and its collaborators"
+ },
+ "C32/game-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "bdf57b1f090c9b176283b5f77249bcd2f35af980fdbb032422949d97923fcdae",
+  "size": [
+   1998,
+   282
+  ],
+  "title": "Game state machine"
+ },
+ "C32/move-pipeline.png": {
+  "kind": "flowchart",
+  "sha256": "fc5ee550c23fb0c20a0d4b354de4d6350f247b4a68802b610935ea692f8b9d1d",
+  "size": [
+   2066,
+   2198
+  ],
+  "title": "One move: validate first, then commit"
+ },
+ "C33/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "33e8dc21645d5319e80c247031170d3d530c455867a8a8d769d20f4e284f9252",
+  "size": [
+   1816,
+   1154
+  ],
+  "title": "Policies, Retention and the streaming RetentionTracker"
+ },
+ "C33/retention-pass.png": {
+  "kind": "flowchart",
+  "sha256": "ae0a319689087a2d00efe21bfa93a4e205c69b05caadb03bcc7635147f63f48f",
+  "size": [
+   3168,
+   448
+  ],
+  "title": "Single pass from raw logs to the report"
+ },
+ "C33/streaming-retention.png": {
+  "kind": "flowchart",
+  "sha256": "54f55d5b90022302576534bcc099bd055a7e2132e557445861ad85182a1eee0d",
+  "size": [
+   2640,
+   696
+  ],
+  "title": "Streaming pipeline (practice extension)"
+ },
+ "C34/ladder-pipeline.png": {
+  "kind": "flowchart",
+  "sha256": "00489c7ee185112a1666ed7fa41b2fbb7c8413cba8456821418ac9bd3a0e60f2",
+  "size": [
+   3168,
+   464
+  ],
+  "title": "Bucket index, BFS layers, then backtracking"
+ },
+ "C34/parent-dag.png": {
+  "kind": "flowchart",
+  "sha256": "c7a253848e69833c0f54775178913230da6d173337abd4b717ce7075b80261f1",
+  "size": [
+   1488,
+   472
+  ],
+  "title": "Parent DAG for cat to dog (arrows point to the child)"
+ },
+ "C35/approach.png": {
+  "kind": "flowchart",
+  "sha256": "71e01228b06acce24ea0713732f395f7c00c8c191c464daa4ad59bbc2dbdd3a5",
+  "size": [
+   3168,
+   444
+  ],
+  "title": "Union-find pass, grouping and output"
+ },
+ "C35/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "f52e9b329508cafcce5e6af42f03acdce9c098ccb4a5cbe7c7818f9cc0ae349b",
+  "size": [
+   1800,
+   402
+  ],
+  "title": "UnionFind and the merge entry points"
+ },
+ "C35/sample-forest.png": {
+  "kind": "flowchart",
+  "sha256": "580bd4d615d1c62135e6d388af1508372384497ac50455c733197484a5aa6a91",
+  "size": [
+   1260,
+   868
+  ],
+  "title": "Union-find forest after the dry-run sample"
+ },
+ "C36/approach.png": {
+  "kind": "flowchart",
+  "sha256": "a2ffb593d676f8cc2c960479cead16714ec65bacbaebb0cea790536b34d05f98",
+  "size": [
+   1318,
+   2744
+  ],
+  "title": "Decision path for one call"
+ },
+ "C36/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "7b9e9eae9b437729b4afc12656824712e5ba45e73322cc9c2513a31ec7575dc5",
+  "size": [
+   2858,
+   712
+  ],
+  "title": "Logger classes and responsibilities"
+ },
+ "C37/approach.png": {
+  "kind": "flowchart",
+  "sha256": "cc2fcc970b21e1aa36b7050a94086df70a7c654c351a516e076bb4098591bf27",
+  "size": [
+   2470,
+   594
+  ],
+  "title": "Iterative stack flatten"
+ },
+ "C37/before-after.png": {
+  "kind": "flowchart",
+  "sha256": "abc0a595412c8bb0d04e756f0b704a58a9e0f3431e882b31d898cd173d00801f",
+  "size": [
+   2544,
+   786
+  ],
+  "title": "Sample structure before and after flattening"
+ },
+ "C37/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "aba9ede07b807ecb1688baf4ccf62e836c461feef02c34b82b6b75317896b677",
+  "size": [
+   1422,
+   414
+  ],
+  "title": "Multilevel list Node and the flatten functions"
+ },
+ "C38/approach.png": {
+  "kind": "flowchart",
+  "sha256": "3d287400d00ef4896647f67a352346ccb69a1d71c124254d4cfe49ea8b85b1c1",
+  "size": [
+   3168,
+   454
+  ],
+  "title": "Greedy scan with lap total and running tank"
+ },
+ "C38/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "0307e8afd895bb62184a21fd52362df2a2e0cff80cba69404911c6ec52d6e135",
+  "size": [
+   2006,
+   492
+  ],
+  "title": "Segment summary for chunked input"
+ },
+ "C38/prefix-minimum.png": {
+  "kind": "flowchart",
+  "sha256": "8f68d1d39bd7f8f23ba9d30749c26b7d8b322254f0a05156e4e9761eb046f7d1",
+  "size": [
+   1436,
+   808
+  ],
+  "title": "Sample prefix sums: the start is the first minimum"
+ },
+ "C39/approach.png": {
+  "kind": "flowchart",
+  "sha256": "aca6478529cd7a299af8c61533f0269e8f1b813168ded5c8e5608bd020b30600",
+  "size": [
+   2424,
+   394
+  ],
+  "title": "BFS with a column index and lo/hi bounds"
+ },
+ "C39/column-buckets.png": {
+  "kind": "flowchart",
+  "sha256": "276555c69d9a73a123988e4825b5f523d5681d73f3184e683d9d9182a8cbbcd6",
+  "size": [
+   1872,
+   216
+  ],
+  "title": "Column buckets emitted from lo to hi"
+ },
+ "C39/sample-tree.png": {
+  "kind": "flowchart",
+  "sha256": "ddba8d18bfb791457d312c5f2752fc0330d263b413514044ce558c8dc4dbb4fb",
+  "size": [
+   1794,
+   824
+  ],
+  "title": "Sample tree with row and column per node"
+ },
+ "C40/approach.png": {
+  "kind": "flowchart",
+  "sha256": "7ba296d3a1daa86956a968ae8a8bc6e9b7c04aa4593c17d7e26b48aec37f638f",
+  "size": [
+   2580,
+   616
+  ],
+  "title": "Sliding window with a zero count"
+ },
+ "C40/best-window.png": {
+  "kind": "flowchart",
+  "sha256": "039ce1d3ac4b7dc150ac3b9d0c28b95664e067d4584ef45d4701c6a20cc08b22",
+  "size": [
+   1840,
+   592
+  ],
+  "title": "Best window on the sample with one flip"
+ },
+ "C40/pattern-choice.png": {
+  "kind": "flowchart",
+  "sha256": "f59d85f597a0b664bd97bfe8b5954b73694f5acc7a9380f258189d8368b5bfbf",
+  "size": [
+   1926,
+   1076
+  ],
+  "title": "Choosing a sliding-window pattern"
+ },
+ "C40/stream-classes.png": {
+  "kind": "classDiagram",
+  "sha256": "252bd8c40c10a566dd1c10e761ea316ac544b19e52b63890a5cd13f16b2c4a4a",
+  "size": [
+   1302,
+   492
+  ],
+  "title": "Streaming classes for one flip and k flips"
+ },
+ "C41/approach.png": {
+  "kind": "flowchart",
+  "sha256": "0f50d9fe516554deda835afc5e04c53097eeb60aa16a6341f4574564ea33fe01",
+  "size": [
+   2602,
+   2910
+  ],
+  "title": "Trie-guided DFS with marking, restore and pruning"
+ },
+ "C41/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "a66388af511e5463be63b712acb5c19b5120b85a1009f1c2e68ee5d2d2d7a282",
+  "size": [
+   1746,
+   546
+  ],
+  "title": "TrieNode schema and the search entry points"
+ },
+ "C41/sample-trie.png": {
+  "kind": "flowchart",
+  "sha256": "8711909ea27a33a667d42ab27ec2dcebb40f2b53f2ed758074b7696daa93c278",
+  "size": [
+   1702,
+   644
+  ],
+  "title": "Dry-run trie: grey nodes are pruned, dd survives unfound"
+ },
+ "C42/approach.png": {
+  "kind": "flowchart",
+  "sha256": "0b9c3d2890de1c118f681384d1f6a6d4bf5b4694a0b370fdcc7b86e0c715dcf3",
+  "size": [
+   3168,
+   486
+  ],
+  "title": "Monotonic-stack left pass, mirrored right pass, combine"
+ },
+ "C42/sample-step.png": {
+  "kind": "flowchart",
+  "sha256": "3275947f8ef43ec3c6aec19c8116c8ea311a66315936441ae02c51128881b8b7",
+  "size": [
+   2674,
+   422
+  ],
+  "title": "Dry-run step i = 4: cap 2 pops three indices"
+ },
+ "C43/approach.png": {
+  "kind": "flowchart",
+  "sha256": "6993caa8800ce3efce1ddb7f45321eb7b438253bd7215e1931c4c000d16b863f",
+  "size": [
+   2440,
+   1478
+  ],
+  "title": "Iterative preorder codec with a versioned header"
+ },
+ "C43/sample-tree.png": {
+  "kind": "flowchart",
+  "sha256": "31b99da880d919fcb6828a821041dbfac6f8466c50616ce1830e9111a98bbde1",
+  "size": [
+   1104,
+   606
+  ],
+  "title": "Dry-run tree with its value and child count per node"
+ },
+ "C44/bfs-levels.png": {
+  "kind": "flowchart",
+  "sha256": "c9ea0d6de49474d8a21aea37467605c372f4b636f5063ae67508126c1433cd8a",
+  "size": [
+   1552,
+   644
+  ],
+  "title": "BFS levels for pattern 1?0? (runs 1, 0 and empty)"
+ },
+ "C44/odometer.png": {
+  "kind": "flowchart",
+  "sha256": "e56bac29209e1a38527ff12ec50902281455e197c193deb114487c9651c6f30f",
+  "size": [
+   2592,
+   524
+  ],
+  "title": "Mixed-radix odometer used by iter_expansions"
+ },
+ "C45/approach.png": {
+  "kind": "flowchart",
+  "sha256": "7fac96fcb8094302edd0a60f608fbd203d49416ea090ddcea3c8307ba432c342",
+  "size": [
+   2432,
+   452
+  ],
+  "title": "Build once, then answer each query in O(log B)"
+ },
+ "C45/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "8ae614d35a2566ca5b056bc4c8bb50d98f2e105cff0cc3bbbcf9d82282833e80",
+  "size": [
+   1414,
+   672
+  ],
+  "title": "TaxSchedule and its error type"
+ },
+ "C46/approach.png": {
+  "kind": "flowchart",
+  "sha256": "5c191d1452975bd2210921bc830e13c1dae91a52418ab4ec99f56af6ccd69377",
+  "size": [
+   3168,
+   726
+  ],
+  "title": "Iterative DFS with a shared path and a depth stack"
+ },
+ "C46/sample-tree.png": {
+  "kind": "flowchart",
+  "sha256": "21371a685de2736dbca4564eed77daf76755a5b0c4a40645e1fd33057543bbaf",
+  "size": [
+   528,
+   528
+  ],
+  "title": "Sample tree (level order 1, 2, 3, 4, 5, None, 6); path to 5 highlighted"
+ },
+ "C47/approach.png": {
+  "kind": "flowchart",
+  "sha256": "a6d04ef5003f96873f5f6531d5233a54cbd68acef7f0d8879bb0dba18e1cbf27",
+  "size": [
+   1936,
+   1828
+  ],
+  "title": "Merge blackouts, cut meetings by policy, count rooms with a min-heap"
+ },
+ "C47/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "36c2a3d239eb407db2291c68fe6a691c178d034902047e9dcb944928e3bc6ef3",
+  "size": [
+   1104,
+   1122
+  ],
+  "title": "CutPolicy and the interval functions"
+ },
+ "C47/sample-timeline.png": {
+  "kind": "gantt",
+  "sha256": "fcde9161f7743bb639731b112abe1107dc6489ed5b754e6edd23cea5d1ec3507",
+  "size": [
+   3168,
+   728
+  ],
+  "title": "Sample day with the 11-12 do-not-schedule period and the SPLIT pieces"
+ },
+ "C48/approach.png": {
+  "kind": "flowchart",
+  "sha256": "04db4d3347100e3397f1eef72a31c33d992f71121582352bcc57e6935c54d231",
+  "size": [
+   3022,
+   826
+  ],
+  "title": "hit and get_hits on a ring of time-tagged buckets"
+ },
+ "C48/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "e3df9d5507dbf0c3a582e018598cb165a6ce6543991efbfac00601cac09b4581",
+  "size": [
+   2402,
+   1108
+  ],
+  "title": "Hit counter classes and their relationships"
+ },
+ "C48/distributed.png": {
+  "kind": "flowchart",
+  "sha256": "f695fa19a0a353a83b9f56ae54a0ba488e3f4691fd6a3a3ad85b59812833d7b4",
+  "size": [
+   2844,
+   596
+  ],
+  "title": "Follow-up: one exact count across many hosts"
+ },
+ "C49/approach.png": {
+  "kind": "flowchart",
+  "sha256": "904a80b07aef4e674578cebf486d3893df04526ed65cc1ce5a76738c03993c5c",
+  "size": [
+   3168,
+   732
+  ],
+  "title": "Bounds DFS with an explicit stack"
+ },
+ "C49/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "4c23208a42ffd9b18fc4010eeba612441630a408a29896e755171b4de3608bed",
+  "size": [
+   1318,
+   956
+  ],
+  "title": "Node type, duplicate policy and validators"
+ },
+ "C49/tree-bounds.png": {
+  "kind": "flowchart",
+  "sha256": "e421a43758051ee7e6cbec01340e742fe0bbc346b62a3eefce53717e9f4304e0",
+  "size": [
+   1640,
+   498
+  ],
+  "title": "Bounds on the tree 10, 5, 15, null, null, 6, 20"
+ },
+ "C50/approach.png": {
+  "kind": "flowchart",
+  "sha256": "659bc8ba5ab79d4f22bfbc1dc0b8d644d0073373e9bd99acf48d404511cce8dd",
+  "size": [
+   2874,
+   552
+  ],
+  "title": "Scan plus iterative BFS on a private copy"
+ },
+ "C50/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "fa26b6aa2443f6c38a617b343ff52e43afbba81bacdaca5794611f467b39652d",
+  "size": [
+   1524,
+   862
+  ],
+  "title": "Union-find, online islands and the functions"
+ },
+ "C50/strips.png": {
+  "kind": "flowchart",
+  "sha256": "cac33440b3b26c58ddf8ea2b7070c0198507732af9cce6b583bdd03aac01b3e5",
+  "size": [
+   1856,
+   606
+  ],
+  "title": "Follow-up: grid too large for one machine"
+ },
+ "C51/approach.png": {
+  "kind": "flowchart",
+  "sha256": "f67a308f92ec2604dc0acdb9ff949c4ce29d27de93444108a0b4817f7efc9faf",
+  "size": [
+   2040,
+   436
+  ],
+  "title": "One pass with three pointers"
+ },
+ "C51/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "d0127850746774d08e185e4adb35dca7b6a6ba907becef8ca7d7f8cef64628fe",
+  "size": [
+   1436,
+   580
+  ],
+  "title": "Node type and the reversal functions"
+ },
+ "C51/k-group.png": {
+  "kind": "flowchart",
+  "sha256": "1a032ce7a82da62ec40d92c5f17b0db4cddbb6aadbb3d1b1a2b330917e1aa8d6",
+  "size": [
+   1702,
+   572
+  ],
+  "title": "Follow-up: reversing groups of k with a dummy node"
+ },
+ "C52/approach.png": {
+  "kind": "flowchart",
+  "sha256": "b35e9b3c02ff692c4009a191fff3953a3913d7ecaa549470a140f0f5396ecc0d",
+  "size": [
+   2470,
+   422
+  ],
+  "title": "Greedy on cost differences"
+ },
+ "C52/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "49885d8c5c37746351ff745d454b3c34feafa851d225162190b8526c4fb7c8a5",
+  "size": [
+   1474,
+   458
+  ],
+  "title": "Plan result and the solver entry points"
+ },
+ "C52/exchange.png": {
+  "kind": "flowchart",
+  "sha256": "8d40c7083d707b601fc21bf2071c1fb3f0e13e2699c219aaab6b00c3ed0edd05",
+  "size": [
+   1996,
+   562
+  ],
+  "title": "Exchange argument: swaps never increase the cost"
+ },
+ "C53/approach.png": {
+  "kind": "flowchart",
+  "sha256": "e0da6622a56e0b13def0fa60896d8e858a5e3ff03253b31ae88b63b2bf6da04a",
+  "size": [
+   1472,
+   1366
+  ],
+  "title": "Ingest, evict, refresh and query"
+ },
+ "C53/classes.png": {
+  "kind": "classDiagram",
+  "sha256": "00c08aa30d1d00ceaa4e06d76ef95c0ab5898d3297fd83e3ed721da4edf664f4",
+  "size": [
+   1464,
+   1698
+  ],
+  "title": "Tracker, buffer and value types"
+ },
+ "CR01/cr01-classes.png": {
+  "kind": "classDiagram",
+  "sha256": "3f8fb34832704804b2300744632e15a43187d9c241e56fbb548cb0180e15e0ba",
+  "size": [
+   2586,
+   1832
+  ],
+  "title": "Broken and corrected worker classes"
+ },
+ "CR01/cr01-dedupe-classes.png": {
+  "kind": "classDiagram",
+  "sha256": "4e9339e4d3c5a9b981b22ba5c9b642bfc1f08c6ad075bf0336eaebb4259fd3f7",
+  "size": [
+   1456,
+   772
+  ],
+  "title": "Corrected duplicate filter"
+ },
+ "CR01/cr01-dedupe-submit.png": {
+  "kind": "flowchart",
+  "sha256": "9f781955802b8ae76ab23c1f4a6570d84abab303335df6ce271a604094bcded5",
+  "size": [
+   3022,
+   854
+  ],
+  "title": "How submit decides"
+ },
+ "CR01/cr01-replay.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "15ac2804dd6f65632451f64876f6847858648901e875d4eda76d5ffabd6de042",
+  "size": [
+   2300,
+   2112
+  ],
+  "title": "Broken versus fixed consume and publish"
+ },
+ "CR01/cr01-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "1d8a0cc507ddf82e541dfa05b93122475ffc9c5c6af80fddb57fead72f00d52b",
+  "size": [
+   1594,
+   1266
+  ],
+  "title": "Corrected worker schema"
+ },
+ "CR02/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "e086070dbf55b2c1d0b61c454d79c09f23838b4be893850c236c6176d32f4d75",
+  "size": [
+   2088,
+   2450
+  ],
+  "title": "Garage module (fixed version)"
+ },
+ "CR02/seq-park-unpark.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "7cbc5acfeeab5e6ac334c8d1f94351da10b4ed4a078e848b1407440ce48467f0",
+  "size": [
+   1440,
+   1928
+  ],
+  "title": "Replayed exit: broken versus fixed"
+ },
+ "CR02/ticket-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "97e610e795e340195d024d37fe4437472e9656c6b8bf52c9e0d6086535826182",
+  "size": [
+   2628,
+   590
+  ],
+  "title": "Ticket lifecycle enforced by the fix"
+ },
+ "CR03/ai-exploration-loop.png": {
+  "kind": "flowchart",
+  "sha256": "1fb8463987dc710fd79e6c91959e25f8a4a79eda1e7e69dcd489090c4b855270",
+  "size": [
+   1794,
+   434
+  ],
+  "title": "AI-assisted exploration loop"
+ },
+ "CR03/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "cf61fc4cc549e7fef03d379bcaabf8f3927c1e4bfd8ac243fed3aa42fc65661e",
+  "size": [
+   2688,
+   1344
+  ],
+  "title": "Order book classes"
+ },
+ "CR03/seq-match-broken-vs-fixed.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "9a5453b87192172e4ecd41cd9ce7e42e19ad666ed519f52447ba70019508f151",
+  "size": [
+   1440,
+   1676
+  ],
+  "title": "Exact fill: broken versus fixed matching"
+ },
+ "CR04/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "67460f0ddbae3f491e7c57486f5a991efe246b1a12f93cdd7d2a1a660a17b8e6",
+  "size": [
+   2306,
+   1068
+  ],
+  "title": "Seat-booking classes after the fix"
+ },
+ "CR04/seq-book-cancel-broken.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "103d8e8480108854c811d2a179fcb6fd168d8534fcd85192a1a3fca0e2c0c9c4",
+  "size": [
+   1426,
+   1724
+  ],
+  "title": "Broken flow: retry and cancel"
+ },
+ "CR04/seq-book-cancel-fixed.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "a0795fbeea4358bc75bce7b62907f1350cb872d6c2f59346e3977cfbd1ba89e5",
+  "size": [
+   1426,
+   1632
+  ],
+  "title": "Fixed flow: replay and cancel"
+ },
+ "CR04/seq-double-booking-race.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "52558edc6a3f81c6a0492f69056c2a0b46ae5b97ffa07bc3f1976171fb5d6798",
+  "size": [
+   1424,
+   1708
+  ],
+  "title": "Two callers race for the last VIP seat"
+ },
+ "CR05/cr05-classes.png": {
+  "kind": "classDiagram",
+  "sha256": "16f274c817126910ca1ed838e8667d139912636f43ec7273a360acdd8f8e8d01",
+  "size": [
+   3168,
+   1666
+  ],
+  "title": "Matchmaking module (fixed version)"
+ },
+ "CR05/cr05-double-booking-race.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "452d7cd29ae9edfe2a194a83eb2d4363d5d7a769080afc97b6452a81153673e8",
+  "size": [
+   1880,
+   2144
+  ],
+  "title": "Two workers race for the same pair: broken versus fixed"
+ },
+ "CR05/cr05-worker-loop.png": {
+  "kind": "flowchart",
+  "sha256": "2d6c547148d424ef03792d945818eb5cab278dc2db8ae07dad91c0a1a2f5c0c0",
+  "size": [
+   3168,
+   542
+  ],
+  "title": "MatchWorker loop after the fix"
+ },
+ "D01/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "85d99f36a629871e9e5282adb29b58108dde8de806d5dbf5189350907ca1bdfd",
+  "size": [
+   3168,
+   592
+  ],
+  "title": "D01 high-level architecture"
+ },
+ "D01/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "65c9bad1ea1f6247dfce7d1150ee7f80003ef60de2473e5fd13c5f1805d14d43",
+  "size": [
+   2998,
+   3416
+  ],
+  "title": "D01 entities, services and multiplicities"
+ },
+ "D01/er-payment-db.png": {
+  "kind": "erDiagram",
+  "sha256": "90ac991550455689181fa54b31c6a61d7e4e8567f6588e8de736223ed0a73e03",
+  "size": [
+   2992,
+   1512
+  ],
+  "title": "D01 payment database and double-entry ledger"
+ },
+ "D01/er-trip-shard.png": {
+  "kind": "erDiagram",
+  "sha256": "68a697998031d957cd3e47dc1c5a7536d1a85d117c3c4bcbe899f3d4a586237e",
+  "size": [
+   2638,
+   1882
+  ],
+  "title": "D01 trip shard tables and keys"
+ },
+ "D01/matching-zoom.png": {
+  "kind": "flowchart",
+  "sha256": "14c4ae6bc4046c642d47c0432989ab3622dffc0904005235224f5896f0b28d15",
+  "size": [
+   3168,
+   858
+  ],
+  "title": "D01 matching and offer zoom-in"
+ },
+ "D01/payment-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "97c1ce618af0719253aa6e1949e1eda0e42c55fa5c01bc13def372d8b015eff5",
+  "size": [
+   2008,
+   2332
+  ],
+  "title": "D01 payment lifecycle with uncertain outcomes"
+ },
+ "D01/seq-accept-retry.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "feb8b16390f54b2ab2409ba9f8e07873c7d4e1687df23d89e0c34123bb3ca01f",
+  "size": [
+   2312,
+   2556
+  ],
+  "title": "D01 accept retry and expiry race"
+ },
+ "D01/seq-capture-unknown.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "82d1b9b9b95c1368d938b56809844b0cd000e63229e021cd12fec29c4c7266ea",
+  "size": [
+   3168,
+   2970
+  ],
+  "title": "D01 capture timeout and reconciliation"
+ },
+ "D01/seq-request-to-assignment.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "354fa4ea6129ee0aa53e0353e4db869aa8e7e6f8ec269c8348d832b71097fbb5",
+  "size": [
+   3168,
+   2860
+  ],
+  "title": "D01 request to assignment"
+ },
+ "D01/trip-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "fffe1a6a9cdb03bef6485dc14eff8b58928888ab57d8f360f1df7ced5ba72e90",
+  "size": [
+   1482,
+   1740
+  ],
+  "title": "D01 trip lifecycle"
+ },
+ "D02/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "03ebbd6d2ecb631b1e243966a89f37a0d04807aa4a7b8732482a94198175002a",
+  "size": [
+   3168,
+   602
+  ],
+  "title": "Rules platform architecture overview"
+ },
+ "D02/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "b1f569ca5700c557959083e6ce64581b058d18963c06131d88b7ac37af808f7d",
+  "size": [
+   3168,
+   1834
+  ],
+  "title": "Rules platform domain model"
+ },
+ "D02/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "332b13e2d353e2b12f790045c61a0cdddce7ceeda5b551307e85d064c155af80",
+  "size": [
+   3168,
+   2000
+  ],
+  "title": "Rule DB and decision DB physical schema"
+ },
+ "D02/rule-lifecycle.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "88cf984a616077648f60aaff2b38bcec6447f260b6a93ae391919b509d2995a5",
+  "size": [
+   1456,
+   1946
+  ],
+  "title": "Rule version lifecycle"
+ },
+ "D02/seq-crash-duplicate.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "db911077ae76b23c4f72c943c2813c821d058ef21e4755a8502a844b2b37cb1b",
+  "size": [
+   2740,
+   1928
+  ],
+  "title": "Crash replay and action retry with DLQ"
+ },
+ "D02/seq-evaluate-event.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "2197afd4c8967108782e06b449f1f4214161e4534ef405fdb94ae1ad1de329d5",
+  "size": [
+   3168,
+   1606
+  ],
+  "title": "Evaluate an event and execute a HOLD"
+ },
+ "D03/alert-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "130d75e0924d9020f49ba7cf9bd8eaa2518988a295b01be097e96df4bbe8667c",
+  "size": [
+   952,
+   1064
+  ],
+  "title": "Alert instance lifecycle"
+ },
+ "D03/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "7a6d7e03efdc88197f5a604eaf0217b23a9e03346c21755eb769f2e8cf7272c8",
+  "size": [
+   3168,
+   870
+  ],
+  "title": "Metrics and alerting platform overview"
+ },
+ "D03/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "bf6adb989c29563a8012515a6db6605db42e11ecd6abcae778e2680b0794c1ff",
+  "size": [
+   3168,
+   2690
+  ],
+  "title": "Domain model and service interfaces"
+ },
+ "D03/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "2d1484af9f4922b2a32d3dd542fd6389969200940a33788f22e006fff56efe70",
+  "size": [
+   3168,
+   2072
+  ],
+  "title": "Control-plane schema (PostgreSQL)"
+ },
+ "D03/host-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "eac6ded51b843d918d875ac593b8d9fa60ae4ea5e9f6f22a0c3d9d866042d0e3",
+  "size": [
+   3168,
+   608
+  ],
+  "title": "Host health lifecycle (server-health variant)"
+ },
+ "D03/seq-alert-fire.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "a695c4b69f9f5c5858f32a4915c205267286ddca7c6af487e0f4b3c39bf04d54",
+  "size": [
+   2746,
+   2512
+  ],
+  "title": "Alert firing with fencing and idempotent paging"
+ },
+ "D03/seq-host-down.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "80b6439959e5e57f977c54613079569c50bdeafb89e10bd9eaef91e6cdd2b280",
+  "size": [
+   3168,
+   2212
+  ],
+  "title": "Host DOWN confirmed from three vantage points"
+ },
+ "D03/seq-ingest.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "1a49a38ec658c1aee10a98aec1567b1328d56b405c9a2dbb2febc8bcb7f478c1",
+  "size": [
+   2320,
+   2402
+  ],
+  "title": "Sample ingestion with backpressure"
+ },
+ "D04/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "30ae81af57176a4bf2ae927679ba38b567cbb5fb4c064bbf6d081d07b651b5bf",
+  "size": [
+   3168,
+   662
+  ],
+  "title": "Company financials data platform overview"
+ },
+ "D04/candidate-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "3b2fb853420e1ab197711e42f3f27c1e9d85d18973ca77924b84e655d3dcdbf5",
+  "size": [
+   3168,
+   858
+  ],
+  "title": "Candidate version lifecycle"
+ },
+ "D04/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "d9632c17cc5d1bfeaf664d2bffab2b13e36fb3a273d90c9849ddd9315201f849",
+  "size": [
+   3168,
+   2688
+  ],
+  "title": "Domain model and owning services"
+ },
+ "D04/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "3ba40134a570e5be0c785908f51cf94fdd23bd309722a4b9e85b3b612375b1ca",
+  "size": [
+   2522,
+   4428
+  ],
+  "title": "Physical schema of the PostgreSQL authority"
+ },
+ "D04/job-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "724ee3c491d1a6a1ec3f88d49918bbf38478f2bd5ad811c7b3e52aae5c81a1c8",
+  "size": [
+   938,
+   1104
+  ],
+  "title": "Pipeline job lease lifecycle"
+ },
+ "D04/pipeline-zoom.png": {
+  "kind": "flowchart",
+  "sha256": "1b3b50143bc899d45cb589693dec15c75bb4275483fa9cd206899549f872ec2f",
+  "size": [
+   3168,
+   478
+  ],
+  "title": "Extraction, validation and review routing"
+ },
+ "D04/seq-correction-publish.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "9f9063909b59aec4b37599927d01c5c1ba0cbccdf8be7975567d384657c5e383",
+  "size": [
+   3168,
+   2266
+  ],
+  "title": "Analyst correction to a consistent client read"
+ },
+ "D04/seq-fencing-duplicates.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "e6821e8988d0a0c3a1568b0ac90124b9db6ff73215774a55846dc778ecf8bf10",
+  "size": [
+   3168,
+   2286
+  ],
+  "title": "Stale worker fencing and duplicate change delivery"
+ },
+ "D05/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "b8f8fb3181e65d297c0e5f7c7b8c5f8ec83bc0aa435308e4a03f7ada8200b15c",
+  "size": [
+   3168,
+   836
+  ],
+  "title": "Ticker top-K architecture overview"
+ },
+ "D05/bucket-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "d5c7b30972232737ae3a28ecee2c251d6e5ae0552cc5b44b8445c74947372729",
+  "size": [
+   816,
+   1864
+  ],
+  "title": "Minute bucket lifecycle driven by the watermark"
+ },
+ "D05/domain-classes.png": {
+  "kind": "classDiagram",
+  "sha256": "de1d6caca015e4f0f502bbcbfb38654ad498074db2b297a83227863104d54b7a",
+  "size": [
+   3168,
+   2926
+  ],
+  "title": "Domain model: mentions, window state and snapshots"
+ },
+ "D05/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "015290eb6bdba660ea8d9fd0cac6b5a3e63ae7ccb41b2113859661accf6a8f24",
+  "size": [
+   2388,
+   1822
+  ],
+  "title": "Physical schema: symbols, snapshots, revisions and counts"
+ },
+ "D05/seq-late-duplicate.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "cecbd272363c3bef17a631a86134a6537fb7cfa72d62cbcb362de966d68222d2",
+  "size": [
+   3168,
+   2548
+  ],
+  "title": "Duplicate delivery, late mention and fenced history write"
+ },
+ "D05/seq-live-top-k.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "bb7ad847e872319bbc209e05037b328c20926cb57392c108413130bc4de8bfe1",
+  "size": [
+   3168,
+   1304
+  ],
+  "title": "Live path from a cashtag post to a dashboard update"
+ },
+ "D05/stream-job.png": {
+  "kind": "flowchart",
+  "sha256": "c28dc4f8bb08bbe628c6f63e2e24c32565cb8f38c937df4da597deb3ed335688",
+  "size": [
+   3168,
+   552
+  ],
+  "title": "Stream job operators, keys and parallelism"
+ },
+ "D06/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "6278b8bc8a4c5e1ad682cf111e8f2cc4f7b0eea074fcef59a451b62fd361ec0a",
+  "size": [
+   3168,
+   1354
+  ],
+  "title": "Market data architecture overview"
+ },
+ "D06/bar-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "4e23489292441533ea2556f982841414218a2c93b4d879c4da030de24c73cce7",
+  "size": [
+   956,
+   1064
+  ],
+  "title": "Bar version state machine"
+ },
+ "D06/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "18d2712779c76d2c2bfac980b7697bd8d77399642403ad33382198bf3ef392eb",
+  "size": [
+   3168,
+   3054
+  ],
+  "title": "Market data domain model and service interfaces"
+ },
+ "D06/client-subscription-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "06ec2e9c596ceb6a11f4d711aecf502552fe3f32531d53ae1707d148b5987cb0",
+  "size": [
+   1538,
+   1534
+  ],
+  "title": "Client subscription state machine"
+ },
+ "D06/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "3199379386ce718f0ad01acba78cdf8456227c11c24906e4777a562bac062150",
+  "size": [
+   2198,
+   3860
+  ],
+  "title": "Physical schema for reference, entitlement, tick and bar data"
+ },
+ "D06/feed-channel-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "863fa822d5597f2fed290c110cd19676720d45380148741519dcd627821a1cd2",
+  "size": [
+   1492,
+   1592
+  ],
+  "title": "Feed channel state machine"
+ },
+ "D06/feed-handler-zoom.png": {
+  "kind": "flowchart",
+  "sha256": "64adeee11acdfcf125aab92dfdca922bc56a920e95eae9d1d32337abe7612dd4",
+  "size": [
+   3112,
+   804
+  ],
+  "title": "Feed handler pipeline zoom-in"
+ },
+ "D06/seq-correction-bars.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "66f3b0a13113d9c2124db0a5c59999005d7543d3cc954bb6086fbf04aaca15df",
+  "size": [
+   3168,
+   1296
+  ],
+  "title": "Trade cancel recomputes a bar version"
+ },
+ "D06/seq-gap-failover.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "c29761f02fd2e7ed028c5f4c5ec388014e6117b37b402cc2e1902857344f06c8",
+  "size": [
+   2742,
+   1832
+  ],
+  "title": "Gap recovery, failover and zombie fencing"
+ },
+ "D06/seq-subscribe-stream.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "94e0d1b27aa00942629e71e62de0b7e95e4ac6ba7c71e5fff698e52b9b0a7b07",
+  "size": [
+   2740,
+   1752
+  ],
+  "title": "Subscribe with snapshot then incremental updates"
+ },
+ "D07/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "007d40388d17925b354269402e89a4dfa9b505547ae67975a0a77d071a91d7d2",
+  "size": [
+   3168,
+   584
+  ],
+  "title": "D07 high-level architecture"
+ },
+ "D07/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "7ca19bd3185e74502d5f89f61fb30b9dc655a498776203312bf5d6db1e279ded",
+  "size": [
+   2016,
+   5598
+  ],
+  "title": "Domain model and service interfaces"
+ },
+ "D07/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "a2674cadfed302b0e113641942a87d5772df95dd582e00f61a06d6bf6a1885f8",
+  "size": [
+   2426,
+   4010
+  ],
+  "title": "Physical schema across PostgreSQL and ScyllaDB"
+ },
+ "D07/seq-late-correction.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "5a2555fcaecf66f6b81dc75823942c0a5b0fc9ca7786335cbd7f1b59a87301a0",
+  "size": [
+   3168,
+   2264
+  ],
+  "title": "D07 late correction and backfill"
+ },
+ "D07/seq-live-wave.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "13493dc19021816d82b5683306fa6dafc03ad417db0078ef6ccf6d0ee2215dec",
+  "size": [
+   3168,
+   1810
+  ],
+  "title": "D07 live wave from tick to commit"
+ },
+ "D07/wave-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "8de192c31ce9b2456a49a1742068df531685fe0074fa5a18df2ac7caca9d29e9",
+  "size": [
+   1510,
+   1354
+  ],
+  "title": "Propagation wave lifecycle"
+ },
+ "D08/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "9754543bab22b15480e4dfa5ad05aa823c1ab5ea8e29096c81655a3e720c6853",
+  "size": [
+   3168,
+   810
+  ],
+  "title": "News comments architecture overview"
+ },
+ "D08/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "eef107c742af120a79a78bbcfc77a211df13efc87a97232b2c46596094a9637d",
+  "size": [
+   3168,
+   2752
+  ],
+  "title": "Comment domain classes and service contracts"
+ },
+ "D08/comment-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "cfa391fba2e195942b4a7c839ae7dd2e82a99140b93c1b0b7249c122a23b410c",
+  "size": [
+   2348,
+   2502
+  ],
+  "title": "Comment moderation state machine"
+ },
+ "D08/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "91264fad5d9badae633f24d63e87b0357ac93c65a6b467fb4b79e65d28e22e4d",
+  "size": [
+   2328,
+   4306
+  ],
+  "title": "Comment store schema per article shard"
+ },
+ "D08/live-fanout-tiers.png": {
+  "kind": "flowchart",
+  "sha256": "bd35ad71777ce390ed4c51e239103a56b6771b40736c980b8ea5ae75d9edf8b0",
+  "size": [
+   3168,
+   600
+  ],
+  "title": "Live fan-out tiers for one article"
+ },
+ "D08/seq-legal-takedown.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "005f77b7b76f003409b5202d3cc629241b236c6814b57eafc4a49da1200f8145",
+  "size": [
+   3168,
+   1608
+  ],
+  "title": "Legal takedown propagated within 60 seconds"
+ },
+ "D08/seq-post-comment.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "811805850633551e49aecab4461a4cf398fe3fd74e7e2e7105e1b98ed450df4b",
+  "size": [
+   3168,
+   1456
+  ],
+  "title": "Post a comment with read-your-own-write and live fan-out"
+ },
+ "D08/seq-vote-retry.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "5f1e852aac4633f52c7df9e4f951f740ae884b5a4b6fe06efd16b93899392bea",
+  "size": [
+   2744,
+   2238
+  ],
+  "title": "Vote retry, clear and exactly-once counting"
+ },
+ "D09/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "0dbbfd709acfbc8dcbd88e35cd154cc19cb77d4feff8873970f1c2d13dcf314f",
+  "size": [
+   3168,
+   1020
+  ],
+  "title": "Photo-sharing service overview"
+ },
+ "D09/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "c429fe2e941f476ad36813497e1752e7f8f4ac81dd56ed9ac75d25976119e5dd",
+  "size": [
+   3168,
+   2528
+  ],
+  "title": "Domain model and owning services"
+ },
+ "D09/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "b6c97a4978140a66ede13727d1cc20c6c41097b4caaf84d0f20bb822dc9173cd",
+  "size": [
+   3168,
+   3768
+  ],
+  "title": "Metadata and graph schema"
+ },
+ "D09/feed-zoom.png": {
+  "kind": "flowchart",
+  "sha256": "7357926e1b987c2543f9dc238fcbcf4264cb408a261916043912369996dbcd22",
+  "size": [
+   3168,
+   790
+  ],
+  "title": "Hybrid fan-out and feed read merge"
+ },
+ "D09/media-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "1f52fd2b1625b4df94056719192be1017cddfbe9c665cb1e319c60fd00bf6667",
+  "size": [
+   1944,
+   2536
+  ],
+  "title": "Media asset lifecycle"
+ },
+ "D09/post-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "e5bb9a10d25f8c8802a9d56b6533ead684fbc04d905ea500580fb5fe450aa4ae",
+  "size": [
+   1036,
+   1466
+  ],
+  "title": "Post lifecycle"
+ },
+ "D09/seq-backup-resume.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "46d640014e818a29033b34d287857d9ea21a59a26813dde9f73e0d6ecdef7615",
+  "size": [
+   2314,
+   2112
+  ],
+  "title": "Backup upload, resume after a drop and expiry"
+ },
+ "D09/seq-feed-read.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "08d773118565fdd324e2ed108e74ba7a6dd12381a5a9a447ffedf8d6a2fa183f",
+  "size": [
+   2300,
+   2018
+  ],
+  "title": "Feed read with merge and lazy rebuild"
+ },
+ "D09/seq-upload-publish.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "973feab7b88f9e6af52d9f4ff4a81133565909e1a0c02205a3c5404ae48e6354",
+  "size": [
+   3168,
+   2176
+  ],
+  "title": "Upload, process and publish a photo post"
+ },
+ "D10/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "8b70674daf3bdeeaf754e9b0ad6cb870c09ec85197386e88284de066c7c0b9cb",
+  "size": [
+   3168,
+   752
+  ],
+  "title": "Architecture overview with priority lanes"
+ },
+ "D10/campaign-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "ca56c272cf5dfa455ebc1efc0ab16ff210f7c9b684bec3857825518d5de0e93e",
+  "size": [
+   1152,
+   1856
+  ],
+  "title": "Campaign state machine"
+ },
+ "D10/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "c7b347cf3c50e1d335a96ff51cd95e30bd1fda1522a5a8db071b9fac7487c38f",
+  "size": [
+   3168,
+   3538
+  ],
+  "title": "Core domain model and service interfaces"
+ },
+ "D10/delivery-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "d290e60de6cf8836e4cf33b701ff5d4948f738f3ea87bf5f474de6521d602021",
+  "size": [
+   2558,
+   2418
+  ],
+  "title": "Delivery state machine"
+ },
+ "D10/dispatch-pipeline.png": {
+  "kind": "flowchart",
+  "sha256": "1bac44b7e30edbc487430fbd606d551fcee02382a7b3935aa226dd0bd165d801",
+  "size": [
+   3168,
+   696
+  ],
+  "title": "Dispatcher pipeline for one delivery"
+ },
+ "D10/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "1df8202dd3bd7af9ae35b961824fa16df83b304f0e71a0fc785cbc4fbaf0cc6a",
+  "size": [
+   3168,
+   2392
+  ],
+  "title": "Physical schema (PostgreSQL and Cassandra)"
+ },
+ "D10/news-alert-flow.png": {
+  "kind": "flowchart",
+  "sha256": "c63f8768190cde404788b5cf9c5393bd03fa9092f9fa8e66e951d5d3000248f4",
+  "size": [
+   3168,
+   540
+  ],
+  "title": "News alert matching and fan-out"
+ },
+ "D10/seq-bulk-campaign.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "c03c2fb8697b712db545e8848f6a0487113653efe60a974c9b5831392eebaf98",
+  "size": [
+   3168,
+   2216
+  ],
+  "title": "Bulk campaign throttle and pause sequence"
+ },
+ "D10/seq-critical-chat.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "0ca98a863ad032417ee0494fa1af96433c603610ab6517c7698c4fe7e60b78cb",
+  "size": [
+   3168,
+   1738
+  ],
+  "title": "Critical chat notification sequence"
+ },
+ "D11/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "d72822d855b3be264b4e21ceb9d0550734a6b3964c55b0212146976d7fe6baae",
+  "size": [
+   3168,
+   1430
+  ],
+  "title": "Train reservation high-level architecture"
+ },
+ "D11/booking-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "71dba1dbe80ebf73e08502a27b98cdffd68dac1ee5cc2f010c883ca942c588de",
+  "size": [
+   1228,
+   1980
+  ],
+  "title": "Booking lifecycle, including expiry and late payment"
+ },
+ "D11/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "4f5d93094b26a02f3837211bcf2a4b65ebe485a2afa875b1b901e8d0e483ebb9",
+  "size": [
+   2514,
+   3884
+  ],
+  "title": "Core domain model and service interfaces"
+ },
+ "D11/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "6f8695835fbef9c66bbf3bae6bf6e98920826659aff6452965a44b6057c61bf6",
+  "size": [
+   3168,
+   1898
+  ],
+  "title": "Booking and payment schema"
+ },
+ "D11/inventory-zoom.png": {
+  "kind": "flowchart",
+  "sha256": "ea664778f796a5dd51c48373259312d5a4e554a5e367f73d73e6f599b9d717c3",
+  "size": [
+   3032,
+   940
+  ],
+  "title": "Inside the inventory write path"
+ },
+ "D11/payment-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "09da7599b8250ddb885e68793ecefe23a536ca599dfc6b190cd316519d7889a7",
+  "size": [
+   1086,
+   1224
+  ],
+  "title": "Payment lifecycle with an explicit UNKNOWN state"
+ },
+ "D11/seq-cancel-promote.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "46f0cc188ae38bcd88b7d8fdfdad59eb43fbb8e5a4d14e146fafab4d2501f84e",
+  "size": [
+   3168,
+   1416
+  ],
+  "title": "Partial cancellation and waitlist promotion"
+ },
+ "D11/seq-expiry-vs-payment.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "1af339d67e7b080a4329ee0b9171c6489a99d53e23891e540a1a45b398593300",
+  "size": [
+   2740,
+   1752
+  ],
+  "title": "Expiry racing a late payment"
+ },
+ "D11/seq-hold-pay-confirm.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "3950159c37a997f64b3bcd69f023edd965fcc01880b221e354ba4ae6baac35d6",
+  "size": [
+   2764,
+   2344
+  ],
+  "title": "Hold, pay and confirm"
+ },
+ "D12/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "d0b6a46ece3c57f6890f3bd1b67ab34c5edddbfed37850e89ff516539038ec9b",
+  "size": [
+   3168,
+   692
+  ],
+  "title": "Collaborative editor architecture overview"
+ },
+ "D12/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "6bed9d9d552b326cb17ee861218ddbc0860bd78ea5a2529c5bc051917245c41e",
+  "size": [
+   3168,
+   2804
+  ],
+  "title": "Document, change log and owner interfaces"
+ },
+ "D12/client-sync-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "db5e21afe24b37f92b9b1097c8d6ad46eb06c5e71d369e2d02cce88079da7c34",
+  "size": [
+   1296,
+   1398
+  ],
+  "title": "Client synchronization states"
+ },
+ "D12/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "e3091cfda5587093184761fa25e16422c65cee2de2fb75387ea3003577e9c577",
+  "size": [
+   2268,
+   5208
+  ],
+  "title": "Physical schema of a document shard"
+ },
+ "D12/owner-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "ffab1265da9e8028797fbfbc23338a7f309bc36a15ef0024ea8505df5a99c42a",
+  "size": [
+   1568,
+   1398
+  ],
+  "title": "Document owner lifecycle with fencing"
+ },
+ "D12/seq-concurrent-edit.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "d0b2d388db8c1f074232e8e21dd8584cbcac39242144600f92549fcbd079bbf3",
+  "size": [
+   2300,
+   1984
+  ],
+  "title": "Two editors change the same document concurrently"
+ },
+ "D12/seq-failover-fencing.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "50270d9c201cf02b3881924e96eee5c21cad9406eda5a602358cb106e51b00aa",
+  "size": [
+   2766,
+   2820
+  ],
+  "title": "Owner failover fences a paused former owner"
+ },
+ "D13/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "2d54bf4025a56255893329654ab981ccf9dbe87488571c997ad35a697bce9ca7",
+  "size": [
+   3168,
+   818
+  ],
+  "title": "Hybrid edge and cloud video surveillance overview"
+ },
+ "D13/camera-health-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "1672009bfd0c2eb0cfe39583d33cac2ccf833cd7fee43d7251b7ec5d2dcb879d",
+  "size": [
+   2598,
+   1914
+  ],
+  "title": "Camera health states driving alerts and gap reasons"
+ },
+ "D13/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "4a88fb031562855b3fba466554d171da3e56880e16c1efbf6e67c8c13eb0fc31",
+  "size": [
+   3168,
+   2332
+  ],
+  "title": "Surveillance domain model and service interfaces"
+ },
+ "D13/edge-recorder.png": {
+  "kind": "flowchart",
+  "sha256": "f15e291b9b85efdc593f7e665a37b8963e7acf2ddc5f2c0f7da23cd55cabc26c",
+  "size": [
+   3168,
+   674
+  ],
+  "title": "Edge recorder node: ingest, segmenting, buffer and upload lanes"
+ },
+ "D13/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "9500092bec044b038893ff85952804a57cae42fc261d8d5485eff5d77f960de7",
+  "size": [
+   3168,
+   2546
+  ],
+  "title": "Physical schema: cameras, segment index, evidence and audit"
+ },
+ "D13/segment-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "dd12173b70634f58215cf197a2c1b5caafab6bb982878132cc942b5416c4ba92",
+  "size": [
+   1314,
+   2062
+  ],
+  "title": "Segment lifecycle from recording to expiry"
+ },
+ "D13/seq-live-view.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "858eda0837146c37615732bdeacb4a5d6696c2f9ca9e08352148430b153965f2",
+  "size": [
+   3168,
+   2166
+  ],
+  "title": "Remote live view of one camera over WebRTC"
+ },
+ "D13/seq-outage-backfill.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "17a0fe21db738240e7a99d727c834f5676619718b236e9073c9e2431d6027474",
+  "size": [
+   2300,
+   1984
+  ],
+  "title": "WAN outage: local recording, then backfill with idempotent registration"
+ },
+ "D13/seq-playback.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "5c8c8433c673fc6df54ea437c60da15c413da0574d222ce0f030802e2a43ca4d",
+  "size": [
+   2300,
+   1780
+  ],
+  "title": "Historical playback: index lookup, signed playlist, ranged reads"
+ },
+ "D14/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "670998b7f140fb359fb3df08174cb0e2256e6eee77e1b257b40927a0c4740e56",
+  "size": [
+   3168,
+   910
+  ],
+  "title": "Kanban board architecture"
+ },
+ "D14/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "1b6d75cb52607119247fee46f7b07baa2999739017aaab7564d04fb64a7d6ee7",
+  "size": [
+   3168,
+   1856
+  ],
+  "title": "Domain model and services"
+ },
+ "D14/column-lifecycle.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "aae40f0c70010e60e574e099adda32f3a47ba1c8028f41d2301961a160bf4c46",
+  "size": [
+   2358,
+   164
+  ],
+  "title": "Column lifecycle"
+ },
+ "D14/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "1f9fbe10bb416470413cee51f62ba5211c7cbe1f0d89f47a78f08dfc83929030",
+  "size": [
+   2814,
+   2954
+  ],
+  "title": "Physical schema on one tenant shard"
+ },
+ "D14/seq-conflict-retry.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "7eeeac17f3772f6d9ee9b0faef64d7d80c253471cca467152d4a7def3d13bb67",
+  "size": [
+   1862,
+   1796
+  ],
+  "title": "Concurrent moves and a retried request"
+ },
+ "D14/seq-move-ticket.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "197588393d3a5b4c83c4c4f6dd21157061126379dbe3820797f358fcb6237273",
+  "size": [
+   3168,
+   1500
+  ],
+  "title": "Move a card and fan it out"
+ },
+ "D14/ticket-workflow.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "b463b74658064c8d1a9afdf30e36a879c85bfd6f5513bce93da8fc012691c7f5",
+  "size": [
+   564,
+   1578
+  ],
+  "title": "Default ticket workflow"
+ },
+ "D15/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "e3b0863a79e8dd5a9ba0bda3600a01eb8629f2055ce9a6f9fed39e58d2e353a6",
+  "size": [
+   3168,
+   930
+  ],
+  "title": "Recipe sharing architecture"
+ },
+ "D15/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "7375cc0c350e6053540c3039c7fe539e58b847e713afda62aa228d92bfe05e17",
+  "size": [
+   3168,
+   1856
+  ],
+  "title": "Recipe sharing domain model"
+ },
+ "D15/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "010829c1a69853a88bbdba31bce5d9d5d11243e85ba77165a23eb2d911ba009d",
+  "size": [
+   3168,
+   3172
+  ],
+  "title": "Recipe sharing physical schema"
+ },
+ "D15/media-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "31749e93ec5d7caed6c42f6791fdd7f3df2c6aaa3e55c9bdb9e0b3e9fa1e4851",
+  "size": [
+   1526,
+   1704
+  ],
+  "title": "Photo upload and processing lifecycle"
+ },
+ "D15/recipe-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "f0754009e713a3ba3254b912e9794b3f06c6f613a9563ba92e5ac564cd2c9d73",
+  "size": [
+   1404,
+   1864
+  ],
+  "title": "Recipe lifecycle"
+ },
+ "D15/seq-rate-recipe.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "b2b135c2fab95bc3718a159a2d6795f626277a04c9b55549a31a88bd85858009",
+  "size": [
+   3168,
+   1878
+  ],
+  "title": "Rate a recipe, duplicate retry and aggregation"
+ },
+ "D15/seq-upload-publish.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "d60af741a754741d549ebd31f1776b78a7e554a95ab1031198b70b6d0a130cdb",
+  "size": [
+   3168,
+   1640
+  ],
+  "title": "Upload photos, submit and publish a recipe"
+ },
+ "D16/analytics-pipeline.png": {
+  "kind": "flowchart",
+  "sha256": "96be0b97c2e2e7bd8faa273a8e41dc101d52abce053dcfffd5e97162e411c923",
+  "size": [
+   3168,
+   496
+  ],
+  "title": "Click analytics pipeline zoom-in"
+ },
+ "D16/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "d7aa8abf7d88b408e6e1dbf9ef693423da78eacc137f0ffeb4aedc9b931c3398",
+  "size": [
+   3168,
+   426
+  ],
+  "title": "URL shortener architecture overview"
+ },
+ "D16/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "e7ae49de52700140a3acd4229bf028f0ec7472bbb718bc11375765ffe3038588",
+  "size": [
+   2672,
+   2980
+  ],
+  "title": "URL shortener domain model"
+ },
+ "D16/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "2f762d285047340bcf499ae1eaa87be0e1a55b654116176b561187fb29d9f79e",
+  "size": [
+   2342,
+   2662
+  ],
+  "title": "URL shortener physical schema"
+ },
+ "D16/link-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "48dff290429a2ec0b93ae4a507544e9566757174f78bcbe97a9922afb68e09a8",
+  "size": [
+   3168,
+   680
+  ],
+  "title": "Link status state machine"
+ },
+ "D16/seq-create-link.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "ef60e082fb365471ade9d4295a00d4d51d17e88569b2bfb6d6f685f37f511a00",
+  "size": [
+   2740,
+   2120
+  ],
+  "title": "Create a short link with idempotency"
+ },
+ "D16/seq-redirect.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "6439500033938bbfd0d7669f9f833c0e4cb158ab819a893b06a316206c057bb4",
+  "size": [
+   2744,
+   2028
+  ],
+  "title": "Redirect with layered cache and async click"
+ },
+ "D16/seq-takedown.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "86c38507dfdd78552c583cedbfa1ad7ebc8910b6d4c22b953a6ded9af8b49304",
+  "size": [
+   3168,
+   1416
+  ],
+  "title": "Takedown propagates to every region"
+ },
+ "L01/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "a2a18fe71ff9f8820f85fa757c6d7cf6914d7b2120a05ed358487ff3234cbd6c",
+  "size": [
+   2132,
+   2144
+  ],
+  "title": "Phonebook classes and ownership"
+ },
+ "L01/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "e27d836254ae7088e484e083efba5d7d00c14dfcbd9a148edd464350f85d8eb2",
+  "size": [
+   1152,
+   528
+  ],
+  "title": "Contacts and their numbers"
+ },
+ "L01/production-architecture.png": {
+  "kind": "flowchart",
+  "sha256": "27d5163393d80f46aa75633bfc582aaac156f1e39562fd472f48c2de371c2df1",
+  "size": [
+   1856,
+   926
+  ],
+  "title": "Production shape (Assumption, not a Bloomberg design)"
+ },
+ "L01/seq-update-reindex.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "110f3a1e0e4a1c3d328475307a914282d884b5262f611bca6a20c3dacef1a219",
+  "size": [
+   1884,
+   1934
+  ],
+  "title": "Update re-indexes only the key difference"
+ },
+ "L02/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "82816a9b0bc394ecf1a0de7293721e89a4bebf69962fa5bd829520cd4c5827b5",
+  "size": [
+   3168,
+   1580
+  ],
+  "title": "Classes, interfaces and multiplicities"
+ },
+ "L02/production-architecture.png": {
+  "kind": "flowchart",
+  "sha256": "cca901f8ad7c2010f1e220ef4ca59f6410083775785ff085a09be58d4100d6d9",
+  "size": [
+   2240,
+   794
+  ],
+  "title": "Production shape (Assumption, not a Bloomberg design)"
+ },
+ "L02/seq-txn-commit.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "3368a81cacc1fbdcab46fafc7792469ed5d0f7f11e039994cab015ed87604432",
+  "size": [
+   2306,
+   1912
+  ],
+  "title": "Set inside a transaction, read your own write, commit"
+ },
+ "L02/txn-lifecycle.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "96be5492ed45b15cc2a083539f77e36069ba9502c23ed3190a7bb16f1f0696e0",
+  "size": [
+   2178,
+   374
+  ],
+  "title": "Transaction lifecycle"
+ },
+ "L03/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "b8d5cae2fb19fbb4c4168b12e4455343dbc7361b7bcc7e1ef071045ffc9115cb",
+  "size": [
+   2784,
+   2290
+  ],
+  "title": "Portfolio classes"
+ },
+ "L03/er-schema.png": {
+  "kind": "erDiagram",
+  "sha256": "6c6e9b372cb6c6e37f1a850648093d18cb47fa6a99662623343b433367ecc001",
+  "size": [
+   1924,
+   1030
+  ],
+  "title": "Persistence model"
+ },
+ "L03/lot-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "6ba735d716309899bb3252e688a78421a9aec26e4e31ff8cfca23cf9e6ec0d65",
+  "size": [
+   2000,
+   328
+  ],
+  "title": "Lot lifecycle"
+ },
+ "L03/production-architecture.png": {
+  "kind": "flowchart",
+  "sha256": "ab35e2cfde45f24e7de4d9f71dd0a9ad69bdce8542c33e2272d094447c286192",
+  "size": [
+   2240,
+   1068
+  ],
+  "title": "Production shape (Assumption, not a Bloomberg design)"
+ },
+ "L03/seq-sell-multi-lot.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "60fe8d255177407a682b67cd45550bc5f5960d55166fda4335013c2cb87f1cbc",
+  "size": [
+   2300,
+   1796
+  ],
+  "title": "Recording a sell that spans two lots"
+ },
+ "MC01/architecture.png": {
+  "kind": "flowchart",
+  "sha256": "deaa18f1d86c0d7d3ac08eebccc624d36f7cdc92ee66532e288733bc6c220197",
+  "size": [
+   3168,
+   488
+  ],
+  "title": "Multi-region quota shares with an aggregator"
+ },
+ "MC01/class-diagram.png": {
+  "kind": "classDiagram",
+  "sha256": "372f97a088569d6b27b67648d54966dbf54020346c1bd3f65845ebfad40325d7",
+  "size": [
+   3168,
+   1212
+  ],
+  "title": "Rate limiter classes"
+ },
+ "MC01/seq-allow.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "8a661217732a807d8d76b999cc902f63d062b2dd8242ca37073728f2b479d197",
+  "size": [
+   2300,
+   1930
+  ],
+  "title": "One allow call from handler to decision"
+ },
+ "SQL01/classes.png": {
+  "kind": "classDiagram",
+  "sha256": "7b723d8e6ee1709ec4e1ff108d47fd8c5593f0f9640a437ae6a57db981c272fd",
+  "size": [
+   1622,
+   650
+  ],
+  "title": "Classes and responsibilities"
+ },
+ "SQL01/er-bitemporal.png": {
+  "kind": "erDiagram",
+  "sha256": "51905a0fcfb5ac01e0b35de695fd9edfb88b121d2163aa48f37cbb1ccaff4a38",
+  "size": [
+   1504,
+   1352
+  ],
+  "title": "Bitemporal schema: valid period vs knowledge time"
+ },
+ "SQL01/seq-publish-read.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "9987bede45e7e8cb920cf6a6b609435ec1682baa568192bb5041b879b641d951",
+  "size": [
+   1860,
+   1800
+  ],
+  "title": "Publish and as-of read"
+ },
+ "SQL01/timeline.png": {
+  "kind": "flowchart",
+  "sha256": "bb743bbab1fad776195c3f60b5e18fe193eb7e65b33574d5256089f49c5962a7",
+  "size": [
+   3168,
+   1038
+  ],
+  "title": "Valid period, source and knowledge time; hexagons are reads"
+ },
+ "T01/classes.png": {
+  "kind": "classDiagram",
+  "sha256": "33abcfba767508b95aa89d8cd9772ec618ca3ee51cdc65b708198bc0e5eafb27",
+  "size": [
+   1134,
+   1120
+  ],
+  "title": "Classes in the runnable example"
+ },
+ "T01/compact-layout.png": {
+  "kind": "flowchart",
+  "sha256": "f6062347460906e27601e967397f752ff5bfc66257ddda77126f4263c840da1c",
+  "size": [
+   1032,
+   942
+  ],
+  "title": "CompactDict after set 10, 3, 17, del 3, set 11"
+ },
+ "T01/lookup.png": {
+  "kind": "flowchart",
+  "sha256": "468dea1790d9fbfcfd6e922479b4cdeb24e5a899c196790d718502faf51420fe",
+  "size": [
+   1516,
+   1676
+  ],
+  "title": "Lookup, insert and delete path"
+ },
+ "T01/slot-states.png": {
+  "kind": "stateDiagram-v2",
+  "sha256": "280872427b268320fe643209dcc0a65ecff35b6a17af908932a9092f7481b014",
+  "size": [
+   2186,
+   228
+  ],
+  "title": "Open-addressing slot states"
+ },
+ "T02/classes.png": {
+  "kind": "classDiagram",
+  "sha256": "bfddee4a2d2d39bca9ec6fb9209314f354157c113b6496045d4eeaf14e4f9885",
+  "size": [
+   1420,
+   940
+  ],
+  "title": "Classes in the runnable example"
+ },
+ "T02/mechanism.png": {
+  "kind": "flowchart",
+  "sha256": "3285eb3b5f3317c7040d62b4cdaec5e8f972151d7f2e476cd8d96e7199bfc406",
+  "size": [
+   2458,
+   1136
+  ],
+  "title": "Inverted index write and query paths"
+ },
+ "T03/mechanism.png": {
+  "kind": "flowchart",
+  "sha256": "20337ee68d76577a8bd2aeb0af27d29b7b47f247afb163e2ea6e51a6b5d8f86b",
+  "size": [
+   3004,
+   606
+  ],
+  "title": "Shadow run, reconciliation and gate"
+ },
+ "T03/rollout.png": {
+  "kind": "sequenceDiagram",
+  "sha256": "dcfa8bee36dfe97d1b245e5b07985167a76769141bcc4882ab3d7d213c961174",
+  "size": [
+   1860,
+   1610
+  ],
+  "title": "Staged rollout with automatic gates"
+ },
+ "round-01-coding--framework/pattern-choice.png": {
+  "kind": "flowchart",
+  "sha256": "69e5d26fa293ee7ae6372953ae70be8240db0d3fb0dfab90f7728320adf1dfac",
+  "size": [
+   2588,
+   2174
+  ],
+  "title": "Choosing a pattern from the problem shape"
+ },
+ "round-02-codebase-debugging-lld-and-review--framework/debug-loop.png": {
+  "kind": "flowchart",
+  "sha256": "76818d7fbf9f3d819e3bbdd23ca3e857b70a220150a33c5791ecb3dc2525c03f",
+  "size": [
+   1478,
+   1708
+  ],
+  "title": "The debugging and ticket loop"
+ },
+ "round-03-system-design--framework/interview-flow.png": {
+  "kind": "flowchart",
+  "sha256": "45957a4522264ea5088ef7d53e6916b4b0ee5d54a08836b3501dce13d7adf80c",
+  "size": [
+   1526,
+   2154
+  ],
+  "title": "A 60-minute design conversation with checkpoints"
+ }
+}
