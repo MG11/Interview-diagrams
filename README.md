@@ -1,10 +1,14 @@
 # Interview Diagrams
 
-Left-to-right diagrams for system design (HLD) interview prep. Each `.png` is rendered from the `.dot` file next to it with Graphviz:
+Left-to-right diagrams for system design (HLD) interview prep. Most `.png` files are rendered from the `.dot` file next to them with Graphviz; the detailed Target-search walkthroughs include editable SVG sources:
 
 ```bash
 dot -Tpng -Gdpi=120 file.dot -o file.png
 ```
+
+## Target Search: Detailed Design Walkthroughs
+
+[Thirteen-topic diagram gallery](target-search-design/README.md): product search, ratings/reviews, search fundamentals, hybrid retrieval, Kafka correctness/Streams/lag, Redis, migration, tail latency, CAP, notifications and distributed rate limiting. PNGs, editable SVGs and text companions are included.
 
 ## Ticketmaster
 - [Architecture](ticketmaster/architecture.png)
